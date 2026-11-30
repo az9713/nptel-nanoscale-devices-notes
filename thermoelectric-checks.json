@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "temperature_K": 300.0,
+  "moments_dimensionless": [
+    0.21409742020226855,
+    0.46312374485828645,
+    1.368514256840488
+  ],
+  "conductance_S": 1.6588464508543393e-05,
+  "seebeck_V_K": -0.00018640540587953625,
+  "peltier_V": -0.05592162176386087,
+  "open_circuit_heat_conductance_W_K": 6.329728963217679e-11,
+  "raw_heat_coefficient_W_K": 2.362169797997706e-10,
+  "finite_bias_checks": [
+    {
+      "relative_step": 0.01,
+      "max_relative_error": 4.715106793673485e-06
+    },
+    {
+      "relative_step": 0.005,
+      "max_relative_error": 1.1787780772598566e-06
+    }
+  ],
+  "variance_dimensionless": 1.7128206630400138,
+  "sharp_window": {
+    "width_kT": 0.03,
+    "conductance_S": 2.440533656866446e-07,
+    "power_factor_W_K2": 7.248794100349483e-15
+  },
+  "conventions": "Physical charge current left to right Ic=-q JN; deltaT=TL-TR; deltaV=VL-VR=-(muL-muR)/q; S=-deltaV/deltaT at Ic=0; heat positive left to right.",
+  "limits": "Elastic single orbital transmission, linear response, no phonon heat. Fixed-height narrowing has vanishing conductance and power."
+}

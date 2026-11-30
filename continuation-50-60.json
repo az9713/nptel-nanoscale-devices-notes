@@ -1,0 +1,136 @@
+{
+  "historical_checkpoint": "After L49, superseded by full course completion",
+  "historical_remaining_sources": [
+    {
+      "number": 50,
+      "title": "Lecture 50: MOS Electrostatics",
+      "video_id": "0wySxjLYtNA",
+      "transcript": "sources/lecture-50.transcript.txt"
+    },
+    {
+      "number": 51,
+      "title": "Lecture 51: MOS Electrostatics",
+      "video_id": "CKvKO1_dB8Y",
+      "transcript": "sources/lecture-51.transcript.txt"
+    },
+    {
+      "number": 52,
+      "title": "Lecture 52: MOSFET: Electrostatics, Threshold Voltage",
+      "video_id": "Ol1s6LPCG_4",
+      "transcript": "sources/lecture-52.transcript.txt"
+    },
+    {
+      "number": 53,
+      "title": "Lecture 53: MOSFET 2D Electrostatics",
+      "video_id": "z5mkI7S_qFY",
+      "transcript": "sources/lecture-53.transcript.txt"
+    },
+    {
+      "number": 54,
+      "title": "Lecture 54: MOSFET: 2D Electrostatics and Quantum Confinement",
+      "video_id": "iT8FBqGvxug",
+      "transcript": "sources/lecture-54.transcript.txt"
+    },
+    {
+      "number": 55,
+      "title": "Lecture 55: ETSOI MOSFETs, Quantum Confinement, Strain Engineering",
+      "video_id": "wkiRza9V5QQ",
+      "transcript": "sources/lecture-55.transcript.txt"
+    },
+    {
+      "number": 56,
+      "title": "Lecture 56: Strain Engineering, Thermoelectric Effects",
+      "video_id": "CvrP9lCeW9s",
+      "transcript": "sources/lecture-56.transcript.txt"
+    },
+    {
+      "number": 57,
+      "title": "Lecture 57: Thermoelectric Effects",
+      "video_id": "N1ZRGnwv8gw",
+      "transcript": "sources/lecture-57.transcript.txt"
+    },
+    {
+      "number": 58,
+      "title": "Lecture 58: Thermoelectric Effects, Quantum Dot Devices",
+      "video_id": "tZBwlUlqwmI",
+      "transcript": "sources/lecture-58.transcript.txt"
+    },
+    {
+      "number": 59,
+      "title": "Lecture 59: Quantum Dot Devices",
+      "video_id": "0eTdK6MNUbM",
+      "transcript": "sources/lecture-59.transcript.txt"
+    },
+    {
+      "number": 60,
+      "title": "Lecture 60: Quantum Dot Devices \u2013 IV Characteristics, DFT, Course Summary",
+      "video_id": "rqaZevuODsk",
+      "transcript": "sources/lecture-60.transcript.txt"
+    }
+  ],
+  "resolved": true,
+  "next_lecture": null,
+  "remaining_sources": [],
+  "completed_lectures": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60
+  ]
+}

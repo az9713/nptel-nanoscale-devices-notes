@@ -1,0 +1,39 @@
+# Private working material: never published
+HANDOFF.md
+README.txt
+qa-screenshots/
+validation/screenshots/
+__pycache__/
+*.pyc
+*.log
+.venv/
+
+# Caption sources, transcripts and acquisition dumps stay private.
+# Only the hashed source manifest and the authored research logs are public.
+sources/*
+!sources/manifest.json
+!sources/research-*.json
+*.vtt
+*.json3
+*.info.json
+*.transcript.txt
+*.transcript.json
+
+# No recordings or audio
+*.mp4
+*.webm
+*.mkv
+*.m4a
+*.mp3
+*.wav
+
+# Pipeline scripts that read private captions, need local checker skills or a
+# local browser, or embed private handoff text stay private. Publish only the
+# scripts that run from public files.
+scripts/*
+!scripts/*_lab.py
+!scripts/exercise_checks.py
+!scripts/check_models.py
+!scripts/build_catalog.py
+!scripts/build_figure.py
+!scripts/export_markdown_mirrors.py

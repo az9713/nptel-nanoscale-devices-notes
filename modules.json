@@ -1,0 +1,216 @@
+[
+  {
+    "file": "lecture-01.html",
+    "title": "Why transistor scaling changes the transport problem",
+    "lectures": [
+      1
+    ],
+    "caption_reviewed": true
+  },
+  {
+    "file": "lecture-02.html",
+    "title": "Resistance without channel collisions",
+    "lectures": [
+      2
+    ],
+    "caption_reviewed": true
+  },
+  {
+    "file": "lecture-03.html",
+    "title": "Quantum states before transport",
+    "lectures": [
+      3
+    ],
+    "caption_reviewed": true
+  },
+  {
+    "file": "module-04-07.html",
+    "title": "Confinement and the origin of energy bands",
+    "lectures": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "caption_reviewed": true
+  },
+  {
+    "file": "module-08-14.html",
+    "title": "Effective mass and counting electronic states",
+    "lectures": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "caption_reviewed": true
+  },
+  {
+    "file": "module-15-16.html",
+    "title": "Fermi statistics, charge, and equilibrium",
+    "lectures": [
+      15,
+      16
+    ],
+    "caption_reviewed": true
+  },
+  {
+    "file": "module-17-20.html",
+    "title": "A contact-driven model of charge and current",
+    "lectures": [
+      17,
+      18,
+      19,
+      20
+    ],
+    "caption_reviewed": true
+  },
+  {
+    "file": "module-21-23.html",
+    "title": "From directional flux to propagating modes",
+    "lectures": [
+      21,
+      22,
+      23
+    ],
+    "caption_reviewed": true
+  },
+  {
+    "file": "module-24-27.html",
+    "title": "From diffusion to conductivity",
+    "lectures": [
+      24,
+      25,
+      26,
+      27
+    ],
+    "caption_reviewed": true
+  },
+  {
+    "file": "module-28-32.html",
+    "title": "Resistance, Fermi integrals, and mobility",
+    "lectures": [
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "caption_reviewed": true
+  },
+  {
+    "file": "module-33-34.html",
+    "title": "Contact voltage, heat, and real subbands",
+    "lectures": [
+      33,
+      34
+    ],
+    "caption_reviewed": true
+  },
+  {
+    "file": "module-35-37.html",
+    "title": "The MOSFET as a controlled barrier",
+    "lectures": [
+      35,
+      36,
+      37
+    ],
+    "caption_reviewed": true
+  },
+  {
+    "file": "module-38-40.html",
+    "title": "Output, injection, and subthreshold control",
+    "lectures": [
+      38,
+      39,
+      40
+    ],
+    "caption_reviewed": true
+  },
+  {
+    "file": "module-41-43.html",
+    "title": "Classical current and the channel field profile",
+    "lectures": [
+      41,
+      42,
+      43
+    ],
+    "caption_reviewed": true
+  },
+  {
+    "file": "module-44-49.html",
+    "title": "Ballistic injection and barrier charge",
+    "lectures": [
+      44,
+      45,
+      46,
+      47,
+      48,
+      49
+    ],
+    "caption_reviewed": true
+  },
+  {
+    "file": "module-50-53.html",
+    "title": "Surface potential, charge, and gate control",
+    "lectures": [
+      50,
+      51,
+      52,
+      53
+    ],
+    "caption_reviewed": true
+  },
+  {
+    "file": "module-54-56.html",
+    "title": "Screening, confinement, and strain",
+    "lectures": [
+      54,
+      55,
+      56
+    ],
+    "caption_reviewed": true
+  },
+  {
+    "file": "module-57-58.html",
+    "title": "Charge, heat, and energy filtering",
+    "lectures": [
+      57,
+      58
+    ],
+    "caption_reviewed": true,
+    "lecture_parts": {
+      "58": "Thermoelectric part"
+    },
+    "source_spans": {
+      "58": {
+        "start_seconds": 0,
+        "end_seconds": 1280,
+        "topic": "Peltier, Kelvin relation and transition"
+      }
+    }
+  },
+  {
+    "file": "module-58-60.html",
+    "title": "Discrete states, charging, and the density functional",
+    "lectures": [
+      58,
+      59,
+      60
+    ],
+    "caption_reviewed": true,
+    "lecture_parts": {
+      "58": "Quantum-dot part"
+    },
+    "source_spans": {
+      "58": {
+        "start_seconds": 1280,
+        "end_seconds": 3129.759,
+        "topic": "Quantum dots, orbital filling and quantum capacitance"
+      }
+    }
+  }
+]

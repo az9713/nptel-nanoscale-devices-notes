@@ -1,0 +1,63 @@
+{
+  "kinetic_coefficient_eV_nm2": 0.03809982110968585,
+  "infinite_well_width_nm": 5.0,
+  "first_three_infinite_well_energies_eV": [
+    0.015041206484194906,
+    0.060164825936779624,
+    0.13537085835775417
+  ],
+  "kp_parameters": {
+    "well_nm": 1.0,
+    "barrier_nm": 0.5,
+    "barrier_eV": 1.0
+  },
+  "edges_below_3eV": [
+    [
+      0.1725506456306608,
+      1
+    ],
+    [
+      0.20990157288936595,
+      -1
+    ],
+    [
+      0.6303831319556588,
+      -1
+    ],
+    [
+      0.824371532353753,
+      1
+    ],
+    [
+      1.2319058231707865,
+      1
+    ],
+    [
+      1.798604932430666,
+      -1
+    ],
+    [
+      1.9558589617777136,
+      -1
+    ],
+    [
+      2.9871120805068516,
+      1
+    ]
+  ],
+  "independent_checks": [
+    {
+      "transfer_edge_eV": 0.1725506456306608,
+      "cosine_target": 1,
+      "finite_difference_150_eV": 0.17251291548112552,
+      "finite_difference_300_eV": 0.17254121137788245
+    },
+    {
+      "transfer_edge_eV": 0.20990157288936595,
+      "cosine_target": -1,
+      "finite_difference_150_eV": 0.209867200185118,
+      "finite_difference_300_eV": 0.20989297836311252
+    }
+  ],
+  "all_assertions_passed": true
+}

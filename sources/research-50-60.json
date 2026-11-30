@@ -1,0 +1,41 @@
+{
+  "scope": "L50\u201360 primary/official support; no unattributed modern device-performance forecast",
+  "records": [
+    {
+      "url": "https://ocw.mit.edu/courses/6-012-microelectronic-devices-and-circuits-fall-2009/resources/mit6_012f09_lec11_gradual/",
+      "role": "Official original MIT course material connects transverse charge control and gradual-channel model",
+      "access": "Official resource link retained; original derivations and lab supplied locally"
+    },
+    {
+      "url": "https://doi.org/10.1109/IEDM.2002.1175779",
+      "role": "Original strained-channel technology report; concrete historical implementation rather than universal gain",
+      "access": "Primary PDF located and indexed text inspected; no full paper reproduction",
+      "link_note": "2026-11-30: the earlier link pointed to a copy on a third-party site; replaced by the publisher DOI (see QA.md)"
+    },
+    {
+      "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.92.057601",
+      "role": "Original high-k interface/band-offset study; dielectric design beyond capacitance",
+      "access": "Primary publisher record/search excerpt inspected"
+    },
+    {
+      "url": "https://www.pnas.org/doi/10.1073/pnas.93.15.7436",
+      "role": "Mahan and Sofo 1996, common transport distribution/narrow transported-energy selection",
+      "access": "Publisher abstract inspected; moment variance proof independently shown in notes, not attributed to unread full equations"
+    },
+    {
+      "url": "https://arxiv.org/abs/1306.0826",
+      "role": "Whitney 2014 PRL112130601; finite-power energy window vs zero-power reversible limit and phonon leakage",
+      "access": "Author abstract inspected; no claim to reproduce full nonlinear optimality proof"
+    },
+    {
+      "url": "https://journals.aps.org/pr/abstract/10.1103/PhysRev.136.B864",
+      "role": "Hohenberg and Kohn1964 density foundation",
+      "access": "Publisher abstract inspected; uniqueness proof supplied directly with nondegeneracy hypotheses"
+    },
+    {
+      "url": "https://journals.aps.org/pr/abstract/10.1103/PhysRev.140.A1133",
+      "role": "Kohn and Sham1965 self-consistent exchange/correlation equations",
+      "access": "Publisher abstract inspected; teaching derivation and exact toy density check supplied locally"
+    }
+  ]
+}

@@ -1,0 +1,306 @@
+{
+  "status": "passed",
+  "failures": [],
+  "public_files": 143,
+  "numbered_lectures": 60,
+  "chapters": 19,
+  "solved_exercises": 114,
+  "laboratories": [
+    {
+      "path": "scripts/mos_electrostatics_lab.py",
+      "returncode": 0
+    },
+    {
+      "path": "scripts/confinement_lab.py",
+      "returncode": 0
+    },
+    {
+      "path": "scripts/confinement_strain_lab.py",
+      "returncode": 0
+    },
+    {
+      "path": "scripts/diffusion_lab.py",
+      "returncode": 0
+    },
+    {
+      "path": "scripts/dos_lab.py",
+      "returncode": 0
+    },
+    {
+      "path": "scripts/dot_dft_lab.py",
+      "returncode": 0
+    },
+    {
+      "path": "scripts/fermi_lab.py",
+      "returncode": 0
+    },
+    {
+      "path": "scripts/fermi_transport_lab.py",
+      "returncode": 0
+    },
+    {
+      "path": "scripts/gradual_channel_lab.py",
+      "returncode": 0
+    },
+    {
+      "path": "scripts/injection_lab.py",
+      "returncode": 0
+    },
+    {
+      "path": "scripts/modes_lab.py",
+      "returncode": 0
+    },
+    {
+      "path": "scripts/mosfet_lab.py",
+      "returncode": 0
+    },
+    {
+      "path": "scripts/scaling_lab.py",
+      "returncode": 0
+    },
+    {
+      "path": "scripts/subband_heat_lab.py",
+      "returncode": 0
+    },
+    {
+      "path": "scripts/thermoelectric_lab.py",
+      "returncode": 0
+    },
+    {
+      "path": "scripts/transport_lab.py",
+      "returncode": 0
+    },
+    {
+      "path": "scripts/exercise_checks.py",
+      "returncode": 0
+    },
+    {
+      "path": "scripts/check_models.py",
+      "returncode": 0
+    }
+  ],
+  "review_bound_files": 57,
+  "rebuilt_files": [
+    "index.html",
+    "source-map.html",
+    "sources/manifest.json",
+    "assets/transport-model.svg",
+    "chapters/lecture-01.md",
+    "chapters/lecture-02.md",
+    "chapters/lecture-03.md",
+    "chapters/module-04-07.md",
+    "chapters/module-08-14.md",
+    "chapters/module-15-16.md",
+    "chapters/module-17-20.md",
+    "chapters/module-21-23.md",
+    "chapters/module-24-27.md",
+    "chapters/module-28-32.md",
+    "chapters/module-33-34.md",
+    "chapters/module-35-37.md",
+    "chapters/module-38-40.md",
+    "chapters/module-41-43.md",
+    "chapters/module-44-49.md",
+    "chapters/module-50-53.md",
+    "chapters/module-54-56.md",
+    "chapters/module-57-58.md",
+    "chapters/module-58-60.md"
+  ],
+  "timestamp_links": 620,
+  "external_links": 590,
+  "chapter_records": [
+    {
+      "path": "chapters/lecture-01.html",
+      "lectures": [
+        1
+      ],
+      "solved_exercises": 6,
+      "words": 2902
+    },
+    {
+      "path": "chapters/lecture-02.html",
+      "lectures": [
+        2
+      ],
+      "solved_exercises": 6,
+      "words": 3093
+    },
+    {
+      "path": "chapters/lecture-03.html",
+      "lectures": [
+        3
+      ],
+      "solved_exercises": 6,
+      "words": 2712
+    },
+    {
+      "path": "chapters/module-04-07.html",
+      "lectures": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "solved_exercises": 6,
+      "words": 3620
+    },
+    {
+      "path": "chapters/module-08-14.html",
+      "lectures": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "solved_exercises": 6,
+      "words": 4083
+    },
+    {
+      "path": "chapters/module-15-16.html",
+      "lectures": [
+        15,
+        16
+      ],
+      "solved_exercises": 6,
+      "words": 2922
+    },
+    {
+      "path": "chapters/module-17-20.html",
+      "lectures": [
+        17,
+        18,
+        19,
+        20
+      ],
+      "solved_exercises": 6,
+      "words": 3184
+    },
+    {
+      "path": "chapters/module-21-23.html",
+      "lectures": [
+        21,
+        22,
+        23
+      ],
+      "solved_exercises": 6,
+      "words": 2802
+    },
+    {
+      "path": "chapters/module-24-27.html",
+      "lectures": [
+        24,
+        25,
+        26,
+        27
+      ],
+      "solved_exercises": 6,
+      "words": 3106
+    },
+    {
+      "path": "chapters/module-28-32.html",
+      "lectures": [
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "solved_exercises": 6,
+      "words": 3048
+    },
+    {
+      "path": "chapters/module-33-34.html",
+      "lectures": [
+        33,
+        34
+      ],
+      "solved_exercises": 6,
+      "words": 2562
+    },
+    {
+      "path": "chapters/module-35-37.html",
+      "lectures": [
+        35,
+        36,
+        37
+      ],
+      "solved_exercises": 6,
+      "words": 2568
+    },
+    {
+      "path": "chapters/module-38-40.html",
+      "lectures": [
+        38,
+        39,
+        40
+      ],
+      "solved_exercises": 6,
+      "words": 3120
+    },
+    {
+      "path": "chapters/module-41-43.html",
+      "lectures": [
+        41,
+        42,
+        43
+      ],
+      "solved_exercises": 6,
+      "words": 2955
+    },
+    {
+      "path": "chapters/module-44-49.html",
+      "lectures": [
+        44,
+        45,
+        46,
+        47,
+        48,
+        49
+      ],
+      "solved_exercises": 6,
+      "words": 3460
+    },
+    {
+      "path": "chapters/module-50-53.html",
+      "lectures": [
+        50,
+        51,
+        52,
+        53
+      ],
+      "solved_exercises": 6,
+      "words": 2936
+    },
+    {
+      "path": "chapters/module-54-56.html",
+      "lectures": [
+        54,
+        55,
+        56
+      ],
+      "solved_exercises": 6,
+      "words": 2760
+    },
+    {
+      "path": "chapters/module-57-58.html",
+      "lectures": [
+        57,
+        58
+      ],
+      "solved_exercises": 6,
+      "words": 2795
+    },
+    {
+      "path": "chapters/module-58-60.html",
+      "lectures": [
+        58,
+        59,
+        60
+      ],
+      "solved_exercises": 6,
+      "words": 4280
+    }
+  ]
+}

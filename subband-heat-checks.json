@@ -1,0 +1,41 @@
+{
+  "passed": true,
+  "contact_heat": [
+    {
+      "spectrum": "constant",
+      "current_A": 3.09923669194546e-05,
+      "source_heat_W": 1.5496183459727308e-06,
+      "drain_heat_W": 1.54961834597273e-06,
+      "total_power_W": 3.099236691945461e-06,
+      "drain_fraction": 0.4999999999999999
+    },
+    {
+      "spectrum": "filter",
+      "current_A": 1.8809640215764907e-06,
+      "source_heat_W": 3.860579967272191e-08,
+      "drain_heat_W": 1.4949060248492717e-07,
+      "total_power_W": 1.8809640215764908e-07,
+      "drain_fraction": 0.794755246618884
+    }
+  ],
+  "subbands": {
+    "thickness_nm": 5,
+    "mass_me": 0.2,
+    "edges_eV": [
+      0.07520603242097451,
+      0.30082412968389804,
+      0.6768542917887707,
+      1.2032965187355922
+    ],
+    "temperature_K": 300,
+    "mu_eV": 0.35,
+    "wire_G_over_G0": 1.8701202158870067,
+    "quadrature_G_over_G0": 1.8701202158870076,
+    "sheet_population_m2": [
+      2.2958069897811603e+17,
+      4.408894884718823e+16,
+      69744537944.53532,
+      99.92421196236855
+    ]
+  }
+}

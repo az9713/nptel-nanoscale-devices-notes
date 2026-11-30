@@ -1,0 +1,163 @@
+{
+  "scope": "calibration lectures 1-3; 4-60 unwritten",
+  "skill_checks": [
+    {
+      "file": "lecture-01.html",
+      "check": "checktex.py",
+      "exit_code": 0,
+      "output": "[checktex] chapters\\lecture-01.html: 62 math segment(s), 0 issue(s)\n"
+    },
+    {
+      "file": "lecture-01.html",
+      "check": "checklt.py",
+      "exit_code": 0,
+      "output": "[checklt] chapters\\lecture-01.html: 0 math segment(s) with raw < or >\n"
+    },
+    {
+      "file": "lecture-01.html",
+      "check": "check_links.py",
+      "exit_code": 0,
+      "output": "[check_links] chapters\\lecture-01.html: 0 internal link(s), 0 broken; 0 unlinked section ref(s)\n"
+    },
+    {
+      "file": "lecture-01.html",
+      "check": "check_svg.py",
+      "exit_code": 0,
+      "output": "[check_svg] chapters\\lecture-01.html: 0 hard issue(s), 0 advisory\n"
+    },
+    {
+      "file": "lecture-01.html",
+      "check": "check_prose.py",
+      "exit_code": 0,
+      "output": "[check_prose] chapters\\lecture-01.html: 0 advisory prose flag(s)\n  (advisory \ufffd verify each; then read every paragraph aloud, generator-script prose included)\n"
+    },
+    {
+      "file": "lecture-01.html",
+      "check": "check_proofs.py",
+      "exit_code": 0,
+      "output": "[check_proofs] chapters\\lecture-01.html: 0 asserted proposition(s) (no adjacent .proof)\n  every proposition/theorem/lemma is proved. (Still eyeball boxed .keyresult siblings \ufffd an unproved sibling law is a judgement call this can't see.)\n"
+    },
+    {
+      "file": "lecture-01.html",
+      "check": "check_code.py",
+      "exit_code": 0,
+      "output": "[check_code] chapters\\lecture-01.html: 0 Python code block(s) checked (pycodestyle); 0 issue(s).\n"
+    },
+    {
+      "file": "lecture-02.html",
+      "check": "checktex.py",
+      "exit_code": 0,
+      "output": "[checktex] chapters\\lecture-02.html: 118 math segment(s), 0 issue(s)\n"
+    },
+    {
+      "file": "lecture-02.html",
+      "check": "checklt.py",
+      "exit_code": 0,
+      "output": "[checklt] chapters\\lecture-02.html: 0 math segment(s) with raw < or >\n"
+    },
+    {
+      "file": "lecture-02.html",
+      "check": "check_links.py",
+      "exit_code": 0,
+      "output": "[check_links] chapters\\lecture-02.html: 0 internal link(s), 0 broken; 0 unlinked section ref(s)\n"
+    },
+    {
+      "file": "lecture-02.html",
+      "check": "check_svg.py",
+      "exit_code": 0,
+      "output": "[check_svg] chapters\\lecture-02.html: 0 hard issue(s), 0 advisory\n"
+    },
+    {
+      "file": "lecture-02.html",
+      "check": "check_prose.py",
+      "exit_code": 0,
+      "output": "[check_prose] chapters\\lecture-02.html: 0 advisory prose flag(s)\n  (advisory \ufffd verify each; then read every paragraph aloud, generator-script prose included)\n"
+    },
+    {
+      "file": "lecture-02.html",
+      "check": "check_proofs.py",
+      "exit_code": 0,
+      "output": "[check_proofs] chapters\\lecture-02.html: 0 asserted proposition(s) (no adjacent .proof)\n  every proposition/theorem/lemma is proved. (Still eyeball boxed .keyresult siblings \ufffd an unproved sibling law is a judgement call this can't see.)\n"
+    },
+    {
+      "file": "lecture-02.html",
+      "check": "check_code.py",
+      "exit_code": 0,
+      "output": "[check_code] chapters\\lecture-02.html: 0 Python code block(s) checked (pycodestyle); 0 issue(s).\n"
+    },
+    {
+      "file": "lecture-03.html",
+      "check": "checktex.py",
+      "exit_code": 0,
+      "output": "[checktex] chapters\\lecture-03.html: 119 math segment(s), 0 issue(s)\n"
+    },
+    {
+      "file": "lecture-03.html",
+      "check": "checklt.py",
+      "exit_code": 0,
+      "output": "[checklt] chapters\\lecture-03.html: 0 math segment(s) with raw < or >\n"
+    },
+    {
+      "file": "lecture-03.html",
+      "check": "check_links.py",
+      "exit_code": 0,
+      "output": "[check_links] chapters\\lecture-03.html: 0 internal link(s), 0 broken; 0 unlinked section ref(s)\n"
+    },
+    {
+      "file": "lecture-03.html",
+      "check": "check_svg.py",
+      "exit_code": 0,
+      "output": "[check_svg] chapters\\lecture-03.html: 0 hard issue(s), 0 advisory\n"
+    },
+    {
+      "file": "lecture-03.html",
+      "check": "check_prose.py",
+      "exit_code": 0,
+      "output": "[check_prose] chapters\\lecture-03.html: 0 advisory prose flag(s)\n  (advisory \ufffd verify each; then read every paragraph aloud, generator-script prose included)\n"
+    },
+    {
+      "file": "lecture-03.html",
+      "check": "check_proofs.py",
+      "exit_code": 0,
+      "output": "[check_proofs] chapters\\lecture-03.html: 0 asserted proposition(s) (no adjacent .proof)\n  every proposition/theorem/lemma is proved. (Still eyeball boxed .keyresult siblings \ufffd an unproved sibling law is a judgement call this can't see.)\n"
+    },
+    {
+      "file": "lecture-03.html",
+      "check": "check_code.py",
+      "exit_code": 0,
+      "output": "[check_code] chapters\\lecture-03.html: 0 Python code block(s) checked (pycodestyle); 0 issue(s).\n"
+    }
+  ],
+  "local_links": [],
+  "source_issues": [],
+  "browser_checks": {
+    "engine": "Edge via official check_math_layout.py",
+    "pages": [
+      1,
+      2,
+      3
+    ],
+    "widths": [
+      1440,
+      390
+    ],
+    "rendered_math_counts": [
+      62,
+      118,
+      119
+    ],
+    "math_errors": 0,
+    "unhidden_inline_scrollbars": 0,
+    "blocked_overflow": 0,
+    "page_overflow": false,
+    "exit_code": 0
+  },
+  "visual_inspection": "Not performed; screenshots not claimed",
+  "numerics": "check_models.py passed; values in numerical-checks.json",
+  "video_files_remaining": [],
+  "passed": true,
+  "latest_batch": "qa-batch-50-60.json",
+  "latest_batch_passed": true,
+  "completed_lecture_coverage": 60,
+  "review_class": "Caption-based author self-review; no full audiovisual or independent expert review"
+}

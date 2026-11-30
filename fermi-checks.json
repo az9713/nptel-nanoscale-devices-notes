@@ -1,0 +1,30 @@
+{
+  "microstate_count": 30,
+  "macrostate_count": 6,
+  "microcanonical_per_spin_occupations": [
+    0.9333333333333333,
+    0.8666666666666667,
+    0.7,
+    0.6333333333333333,
+    0.5,
+    0.36666666666666664
+  ],
+  "grand_canonical_matched_occupations": [
+    0.9110442655383905,
+    0.8503751855291927,
+    0.7592625732889627,
+    0.6363912123001197,
+    0.4927077857241482,
+    0.35021897761918575
+  ],
+  "matched_beta_per_eV": 0.5889058828052619,
+  "matched_mu_eV": 4.950465895578383,
+  "matched_kT_eV": 1.6980642055000117,
+  "macrostate_example_weight": 16,
+  "kT_300K_eV": 0.025851999786435,
+  "thermal_10_90_width_eV": 0.11360529860809136,
+  "integrated_response_kernel": 0.9999999958776913,
+  "fermi_2D_occupation_integral_eV": 0.053490460363010396,
+  "independent_quadrature_eV": 0.05349046125226736,
+  "all_checks_passed": true
+}

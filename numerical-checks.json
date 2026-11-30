@@ -1,0 +1,13 @@
+{
+  "zero_scattering_probability": [
+    4.5399929762484854e-05,
+    0.9048374180359595
+  ],
+  "half_probability_length_nm": 69.31471805599453,
+  "conductance_quantum_S": 7.748091729863649e-05,
+  "resistance_quantum_ohm": 12906.403729652257,
+  "three_mode_T08_resistance_ohm": 5377.668220688441,
+  "three_mode_T08_current_at_1mV_A": 1.8595420151672757e-07,
+  "electron_energy_k1nm_eV": 0.03809982110968584,
+  "electron_velocity_k1nm_ms": 115767.63596388922
+}

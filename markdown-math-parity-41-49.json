@@ -1,0 +1,379 @@
+{
+  "scope": "TeX formula equality after whitespace normalization; not prose or rendering review",
+  "pairs": 62,
+  "mismatches": 0,
+  "records": [
+    {
+      "html": "connections/bands-and-floquet.html",
+      "html_expressions": 98,
+      "markdown_expressions": 98,
+      "equal_in_order": true
+    },
+    {
+      "html": "structural_biology/notes/lecture-01.html",
+      "html_expressions": 49,
+      "markdown_expressions": 49,
+      "equal_in_order": true
+    },
+    {
+      "html": "structural_biology/notes/module-02.html",
+      "html_expressions": 32,
+      "markdown_expressions": 32,
+      "equal_in_order": true
+    },
+    {
+      "html": "structural_biology/notes/module-03.html",
+      "html_expressions": 17,
+      "markdown_expressions": 17,
+      "equal_in_order": true
+    },
+    {
+      "html": "structural_biology/notes/module-04.html",
+      "html_expressions": 22,
+      "markdown_expressions": 22,
+      "equal_in_order": true
+    },
+    {
+      "html": "structural_biology/notes/module-05.html",
+      "html_expressions": 47,
+      "markdown_expressions": 47,
+      "equal_in_order": true
+    },
+    {
+      "html": "structural_biology/notes/module-06.html",
+      "html_expressions": 53,
+      "markdown_expressions": 53,
+      "equal_in_order": true
+    },
+    {
+      "html": "structural_biology/notes/module-07.html",
+      "html_expressions": 33,
+      "markdown_expressions": 33,
+      "equal_in_order": true
+    },
+    {
+      "html": "structural_biology/notes/module-08.html",
+      "html_expressions": 88,
+      "markdown_expressions": 88,
+      "equal_in_order": true
+    },
+    {
+      "html": "structural_biology/notes/module-09.html",
+      "html_expressions": 14,
+      "markdown_expressions": 14,
+      "equal_in_order": true
+    },
+    {
+      "html": "polymer_physics/chapters/01-populations.html",
+      "html_expressions": 92,
+      "markdown_expressions": 92,
+      "equal_in_order": true
+    },
+    {
+      "html": "polymer_physics/chapters/02-random-walks.html",
+      "html_expressions": 200,
+      "markdown_expressions": 200,
+      "equal_in_order": true
+    },
+    {
+      "html": "polymer_physics/chapters/03-semiflexible-gaussian.html",
+      "html_expressions": 153,
+      "markdown_expressions": 153,
+      "equal_in_order": true
+    },
+    {
+      "html": "polymer_physics/chapters/04-elasticity-size.html",
+      "html_expressions": 189,
+      "markdown_expressions": 189,
+      "equal_in_order": true
+    },
+    {
+      "html": "polymer_physics/chapters/05-solvent-scaling.html",
+      "html_expressions": 304,
+      "markdown_expressions": 304,
+      "equal_in_order": true
+    },
+    {
+      "html": "polymer_physics/chapters/06-structure-monte-carlo.html",
+      "html_expressions": 266,
+      "markdown_expressions": 266,
+      "equal_in_order": true
+    },
+    {
+      "html": "polymer_physics/chapters/07-thermodynamics.html",
+      "html_expressions": 261,
+      "markdown_expressions": 261,
+      "equal_in_order": true
+    },
+    {
+      "html": "nanoscale_devices/chapters/lecture-01.html",
+      "html_expressions": 62,
+      "markdown_expressions": 62,
+      "equal_in_order": true
+    },
+    {
+      "html": "nanoscale_devices/chapters/lecture-02.html",
+      "html_expressions": 118,
+      "markdown_expressions": 118,
+      "equal_in_order": true
+    },
+    {
+      "html": "nanoscale_devices/chapters/lecture-03.html",
+      "html_expressions": 119,
+      "markdown_expressions": 119,
+      "equal_in_order": true
+    },
+    {
+      "html": "nanoscale_devices/chapters/module-04-07.html",
+      "html_expressions": 154,
+      "markdown_expressions": 154,
+      "equal_in_order": true
+    },
+    {
+      "html": "nanoscale_devices/chapters/module-08-14.html",
+      "html_expressions": 159,
+      "markdown_expressions": 159,
+      "equal_in_order": true
+    },
+    {
+      "html": "nanoscale_devices/chapters/module-15-16.html",
+      "html_expressions": 101,
+      "markdown_expressions": 101,
+      "equal_in_order": true
+    },
+    {
+      "html": "nanoscale_devices/chapters/module-17-20.html",
+      "html_expressions": 113,
+      "markdown_expressions": 113,
+      "equal_in_order": true
+    },
+    {
+      "html": "nanoscale_devices/chapters/module-21-23.html",
+      "html_expressions": 101,
+      "markdown_expressions": 101,
+      "equal_in_order": true
+    },
+    {
+      "html": "nanoscale_devices/chapters/module-24-27.html",
+      "html_expressions": 138,
+      "markdown_expressions": 138,
+      "equal_in_order": true
+    },
+    {
+      "html": "nanoscale_devices/chapters/module-28-32.html",
+      "html_expressions": 121,
+      "markdown_expressions": 121,
+      "equal_in_order": true
+    },
+    {
+      "html": "nanoscale_devices/chapters/module-33-34.html",
+      "html_expressions": 58,
+      "markdown_expressions": 58,
+      "equal_in_order": true
+    },
+    {
+      "html": "nanoscale_devices/chapters/module-35-37.html",
+      "html_expressions": 51,
+      "markdown_expressions": 51,
+      "equal_in_order": true
+    },
+    {
+      "html": "nanoscale_devices/chapters/module-38-40.html",
+      "html_expressions": 87,
+      "markdown_expressions": 87,
+      "equal_in_order": true
+    },
+    {
+      "html": "nanoscale_devices/chapters/module-41-43.html",
+      "html_expressions": 76,
+      "markdown_expressions": 76,
+      "equal_in_order": true
+    },
+    {
+      "html": "nanoscale_devices/chapters/module-44-49.html",
+      "html_expressions": 108,
+      "markdown_expressions": 108,
+      "equal_in_order": true
+    },
+    {
+      "html": "fiction_epics_novels_poetry/chapters/01-genre.html",
+      "html_expressions": 0,
+      "markdown_expressions": 0,
+      "equal_in_order": true
+    },
+    {
+      "html": "fiction_epics_novels_poetry/chapters/02-epic-novel.html",
+      "html_expressions": 0,
+      "markdown_expressions": 0,
+      "equal_in_order": true
+    },
+    {
+      "html": "fiction_epics_novels_poetry/chapters/03-novel-commentary.html",
+      "html_expressions": 0,
+      "markdown_expressions": 0,
+      "equal_in_order": true
+    },
+    {
+      "html": "fiction_epics_novels_poetry/chapters/04-novel-existence.html",
+      "html_expressions": 0,
+      "markdown_expressions": 0,
+      "equal_in_order": true
+    },
+    {
+      "html": "fiction_epics_novels_poetry/chapters/05-novel-features.html",
+      "html_expressions": 0,
+      "markdown_expressions": 0,
+      "equal_in_order": true
+    },
+    {
+      "html": "fiction_epics_novels_poetry/chapters/06-tragedy-absurdity.html",
+      "html_expressions": 0,
+      "markdown_expressions": 0,
+      "equal_in_order": true
+    },
+    {
+      "html": "fiction_epics_novels_poetry/chapters/07-modern-novel.html",
+      "html_expressions": 0,
+      "markdown_expressions": 0,
+      "equal_in_order": true
+    },
+    {
+      "html": "dynamical_systems_control/chapters/01-modeling.html",
+      "html_expressions": 166,
+      "markdown_expressions": 166,
+      "equal_in_order": true
+    },
+    {
+      "html": "dynamical_systems_control/chapters/02-controllability.html",
+      "html_expressions": 179,
+      "markdown_expressions": 179,
+      "equal_in_order": true
+    },
+    {
+      "html": "dynamical_systems_control/chapters/03-observability.html",
+      "html_expressions": 175,
+      "markdown_expressions": 175,
+      "equal_in_order": true
+    },
+    {
+      "html": "dynamical_systems_control/chapters/04-feedback.html",
+      "html_expressions": 180,
+      "markdown_expressions": 180,
+      "equal_in_order": true
+    },
+    {
+      "html": "dynamical_systems_control/chapters/05-observers-stabilization.html",
+      "html_expressions": 170,
+      "markdown_expressions": 170,
+      "equal_in_order": true
+    },
+    {
+      "html": "dynamical_systems_control/chapters/06-discrete-models.html",
+      "html_expressions": 136,
+      "markdown_expressions": 136,
+      "equal_in_order": true
+    },
+    {
+      "html": "dynamical_systems_control/chapters/07-lyapunov-certificates.html",
+      "html_expressions": 192,
+      "markdown_expressions": 192,
+      "equal_in_order": true
+    },
+    {
+      "html": "dynamical_systems_control/chapters/08-continuous-optimal-control.html",
+      "html_expressions": 190,
+      "markdown_expressions": 190,
+      "equal_in_order": true
+    },
+    {
+      "html": "dynamical_systems_control/chapters/09-discrete-optimal-control.html",
+      "html_expressions": 154,
+      "markdown_expressions": 154,
+      "equal_in_order": true
+    },
+    {
+      "html": "dynamical_systems_control/chapters/10-discrete-structure-stability.html",
+      "html_expressions": 167,
+      "markdown_expressions": 167,
+      "equal_in_order": true
+    },
+    {
+      "html": "dynamical_systems_control/chapters/11-sampling-aliasing.html",
+      "html_expressions": 167,
+      "markdown_expressions": 167,
+      "equal_in_order": true
+    },
+    {
+      "html": "dynamical_systems_control/chapters/12-dynamics-formulation.html",
+      "html_expressions": 157,
+      "markdown_expressions": 157,
+      "equal_in_order": true
+    },
+    {
+      "html": "dynamical_systems_control/chapters/13-existence-uniqueness.html",
+      "html_expressions": 196,
+      "markdown_expressions": 196,
+      "equal_in_order": true
+    },
+    {
+      "html": "dynamical_systems_control/chapters/14-linear-framework.html",
+      "html_expressions": 160,
+      "markdown_expressions": 160,
+      "equal_in_order": true
+    },
+    {
+      "html": "dynamical_systems_control/chapters/15-linear-solution-methods.html",
+      "html_expressions": 173,
+      "markdown_expressions": 173,
+      "equal_in_order": true
+    },
+    {
+      "html": "dynamical_systems_control/chapters/16-fundamental-matrices.html",
+      "html_expressions": 181,
+      "markdown_expressions": 181,
+      "equal_in_order": true
+    },
+    {
+      "html": "dynamical_systems_control/chapters/17-forced-evolution.html",
+      "html_expressions": 109,
+      "markdown_expressions": 109,
+      "equal_in_order": true
+    },
+    {
+      "html": "dynamical_systems_control/chapters/18-equilibria-and-stability.html",
+      "html_expressions": 184,
+      "markdown_expressions": 184,
+      "equal_in_order": true
+    },
+    {
+      "html": "dynamical_systems_control/chapters/19-nonlinear-linearization.html",
+      "html_expressions": 144,
+      "markdown_expressions": 144,
+      "equal_in_order": true
+    },
+    {
+      "html": "dynamical_systems_control/chapters/20-orbits-and-conservation.html",
+      "html_expressions": 154,
+      "markdown_expressions": 154,
+      "equal_in_order": true
+    },
+    {
+      "html": "dynamical_systems_control/chapters/21-planar-portrait-classification.html",
+      "html_expressions": 173,
+      "markdown_expressions": 173,
+      "equal_in_order": true
+    },
+    {
+      "html": "dynamical_systems_control/chapters/22-periodic-orbits-and-limit-cycles.html",
+      "html_expressions": 107,
+      "markdown_expressions": 107,
+      "equal_in_order": true
+    },
+    {
+      "html": "dynamical_systems_control/chapters/23-direct-lyapunov-methods.html",
+      "html_expressions": 224,
+      "markdown_expressions": 224,
+      "equal_in_order": true
+    }
+  ]
+}

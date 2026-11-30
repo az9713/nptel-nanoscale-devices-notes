@@ -1,0 +1,51 @@
+{
+  "passed": true,
+  "random_walk": [
+    {
+      "L_over_lambda": 0.1,
+      "trajectories": 70000,
+      "measured": 0.9105428571428571,
+      "expected": 0.9090909090909091,
+      "standard_error": 0.0010865714630312671
+    },
+    {
+      "L_over_lambda": 1.0,
+      "trajectories": 70000,
+      "measured": 0.5013571428571428,
+      "expected": 0.5,
+      "standard_error": 0.001889822365046136
+    },
+    {
+      "L_over_lambda": 10.0,
+      "trajectories": 70000,
+      "measured": 0.09044285714285714,
+      "expected": 0.09090909090909091,
+      "standard_error": 0.001086571463031267
+    }
+  ],
+  "finite_volume": {
+    "nodes": 201,
+    "max_flux_error": 1.5631940186722204e-13,
+    "inventory": 0.4999999999999932
+  },
+  "thermal_response": {
+    "convolution": 0.5288186566695292,
+    "finite_bias": [
+      {
+        "qV_over_kT": 0.2,
+        "normalized_conductance": 0.5288736709694734,
+        "error": 5.501429994414497e-05
+      },
+      {
+        "qV_over_kT": 0.1,
+        "normalized_conductance": 0.5288324087544286,
+        "error": 1.3752084899398831e-05
+      },
+      {
+        "qV_over_kT": 0.05,
+        "normalized_conductance": 0.5288220945975112,
+        "error": 3.437927981964073e-06
+      }
+    ]
+  }
+}

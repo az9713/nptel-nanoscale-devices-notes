@@ -1,0 +1,100 @@
+{
+  "passed": true,
+  "cartesian_moment_checks": [
+    {
+      "eta_source": -4.0,
+      "qV_over_kT": 0.0,
+      "cartesian_velocity_m_s": 0.0,
+      "fermi_integral_velocity_m_s": 0.0
+    },
+    {
+      "eta_source": -4.0,
+      "qV_over_kT": 0.5,
+      "cartesian_velocity_m_s": 29388.74661425099,
+      "fermi_integral_velocity_m_s": 29388.74661425131
+    },
+    {
+      "eta_source": -4.0,
+      "qV_over_kT": 5.0,
+      "cartesian_velocity_m_s": 118997.71249736755,
+      "fermi_integral_velocity_m_s": 118997.71249736879
+    },
+    {
+      "eta_source": 0.0,
+      "qV_over_kT": 0.0,
+      "cartesian_velocity_m_s": 0.0,
+      "fermi_integral_velocity_m_s": 0.0
+    },
+    {
+      "eta_source": 0.0,
+      "qV_over_kT": 0.5,
+      "cartesian_velocity_m_s": 26551.62763000001,
+      "fermi_integral_velocity_m_s": 26551.627630000254
+    },
+    {
+      "eta_source": 0.0,
+      "qV_over_kT": 5.0,
+      "cartesian_velocity_m_s": 130371.53318925232,
+      "fermi_integral_velocity_m_s": 130371.53318925353
+    },
+    {
+      "eta_source": 4.0,
+      "qV_over_kT": 0.0,
+      "cartesian_velocity_m_s": 0.0,
+      "fermi_integral_velocity_m_s": 0.0
+    },
+    {
+      "eta_source": 4.0,
+      "qV_over_kT": 0.5,
+      "cartesian_velocity_m_s": 16791.936454823863,
+      "fermi_integral_velocity_m_s": 16791.93645482343
+    },
+    {
+      "eta_source": 4.0,
+      "qV_over_kT": 5.0,
+      "cartesian_velocity_m_s": 171754.0063796465,
+      "fermi_integral_velocity_m_s": 171754.0063796467
+    }
+  ],
+  "fixed_charge_compensation": [
+    {
+      "equilibrium_eta": -5.0,
+      "high_bias_eta": -4.303489508218016,
+      "barrier_shift_meV": -18.00618908479796
+    },
+    {
+      "equilibrium_eta": 0.0,
+      "high_bias_eta": 1.098612288667735,
+      "barrier_shift_meV": -28.401324652013738
+    },
+    {
+      "equilibrium_eta": 4.0,
+      "high_bias_eta": 8.035976299458936,
+      "barrier_shift_meV": -104.33805843167129
+    }
+  ],
+  "nanowire_checks": [
+    {
+      "eta_source": -3.0,
+      "qV_over_kT": 2.0,
+      "current_A": 8.387115709966196e-08,
+      "linear_density_m_inverse": 5695669.969902683,
+      "velocity_m_s": 91908.86952531918
+    },
+    {
+      "eta_source": 0.0,
+      "qV_over_kT": 2.0,
+      "current_A": 1.1341577526974577e-06,
+      "linear_density_m_inverse": 75711793.73467046,
+      "velocity_m_s": 93497.40055213631
+    },
+    {
+      "eta_source": 4.0,
+      "qV_over_kT": 2.0,
+      "current_A": 3.788186826886734e-06,
+      "linear_density_m_inverse": 379322042.3165365,
+      "velocity_m_s": 62332.26603803803
+    }
+  ],
+  "thermal_speed_m_s": 120304.7664239684
+}
