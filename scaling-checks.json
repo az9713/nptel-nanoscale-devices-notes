@@ -1,0 +1,56 @@
+{
+  "model": "Independent constant-rate scattering per distance; fixed-area similarity scaling",
+  "seed": 20261130,
+  "samples": 400000,
+  "survival": [
+    {
+      "L_nm": 10.0,
+      "monte_carlo": 0.9046475,
+      "closed_form": 0.9048374180359595,
+      "standard_error": 0.00046396838512440094
+    },
+    {
+      "L_nm": 69.31471805599453,
+      "monte_carlo": 0.4997825,
+      "closed_form": 0.5,
+      "standard_error": 0.0007905694150420948
+    },
+    {
+      "L_nm": 300.0,
+      "monte_carlo": 0.0499275,
+      "closed_form": 0.049787068367863944,
+      "standard_error": 0.00034390520565701527
+    }
+  ],
+  "mean_free_flight_nm": {
+    "monte_carlo": 100.09307211082019,
+    "model": 100.0
+  },
+  "rk4_survival": {
+    "L10": 0.9048374180359602,
+    "L1000": 4.539992976485932e-05
+  },
+  "two_mechanisms": {
+    "lambda1_nm": 100.0,
+    "lambda2_nm": 50.0,
+    "combined_nm": 33.333333333333336,
+    "P0_10nm": 0.7408182206817179,
+    "monte_carlo": 0.740455,
+    "mean_flight_mc": 33.32531754469365
+  },
+  "scaling": {
+    "s_double": 0.7071067811865475,
+    "s_four": 0.5,
+    "box_sites": 100000,
+    "ten_year_growth": {
+      "1.5": 101.59366732596479,
+      "2.0": 32.0
+    },
+    "ten_year_length_factor": {
+      "1.5": 0.09921256574801246,
+      "2.0": 0.1767766952966369
+    },
+    "years_for_1000x_at_2yr": 19.931568569324174
+  },
+  "limits": "Teaching model: no backscattering geometry, energy dependence or device transmission; similarity scaling assumes fixed area and packing efficiency."
+}

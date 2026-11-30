@@ -1,0 +1,122 @@
+{
+  "scope": "2026-11-30 top-up: _coordination/audit_markdown_math.py expressions() and control-byte test applied to the 19 nanoscale chapter pairs; receipt written course-locally",
+  "pairs": 19,
+  "mismatches": 0,
+  "invalid_controls": [],
+  "records": [
+    {
+      "html": "nanoscale_devices/chapters/lecture-01.html",
+      "html_expressions": 91,
+      "markdown_expressions": 91,
+      "equal_in_order": true
+    },
+    {
+      "html": "nanoscale_devices/chapters/lecture-02.html",
+      "html_expressions": 161,
+      "markdown_expressions": 161,
+      "equal_in_order": true
+    },
+    {
+      "html": "nanoscale_devices/chapters/lecture-03.html",
+      "html_expressions": 150,
+      "markdown_expressions": 150,
+      "equal_in_order": true
+    },
+    {
+      "html": "nanoscale_devices/chapters/module-04-07.html",
+      "html_expressions": 177,
+      "markdown_expressions": 177,
+      "equal_in_order": true
+    },
+    {
+      "html": "nanoscale_devices/chapters/module-08-14.html",
+      "html_expressions": 159,
+      "markdown_expressions": 159,
+      "equal_in_order": true
+    },
+    {
+      "html": "nanoscale_devices/chapters/module-15-16.html",
+      "html_expressions": 124,
+      "markdown_expressions": 124,
+      "equal_in_order": true
+    },
+    {
+      "html": "nanoscale_devices/chapters/module-17-20.html",
+      "html_expressions": 132,
+      "markdown_expressions": 132,
+      "equal_in_order": true
+    },
+    {
+      "html": "nanoscale_devices/chapters/module-21-23.html",
+      "html_expressions": 118,
+      "markdown_expressions": 118,
+      "equal_in_order": true
+    },
+    {
+      "html": "nanoscale_devices/chapters/module-24-27.html",
+      "html_expressions": 176,
+      "markdown_expressions": 176,
+      "equal_in_order": true
+    },
+    {
+      "html": "nanoscale_devices/chapters/module-28-32.html",
+      "html_expressions": 166,
+      "markdown_expressions": 166,
+      "equal_in_order": true
+    },
+    {
+      "html": "nanoscale_devices/chapters/module-33-34.html",
+      "html_expressions": 93,
+      "markdown_expressions": 93,
+      "equal_in_order": true
+    },
+    {
+      "html": "nanoscale_devices/chapters/module-35-37.html",
+      "html_expressions": 98,
+      "markdown_expressions": 98,
+      "equal_in_order": true
+    },
+    {
+      "html": "nanoscale_devices/chapters/module-38-40.html",
+      "html_expressions": 119,
+      "markdown_expressions": 119,
+      "equal_in_order": true
+    },
+    {
+      "html": "nanoscale_devices/chapters/module-41-43.html",
+      "html_expressions": 122,
+      "markdown_expressions": 122,
+      "equal_in_order": true
+    },
+    {
+      "html": "nanoscale_devices/chapters/module-44-49.html",
+      "html_expressions": 161,
+      "markdown_expressions": 161,
+      "equal_in_order": true
+    },
+    {
+      "html": "nanoscale_devices/chapters/module-50-53.html",
+      "html_expressions": 144,
+      "markdown_expressions": 144,
+      "equal_in_order": true
+    },
+    {
+      "html": "nanoscale_devices/chapters/module-54-56.html",
+      "html_expressions": 113,
+      "markdown_expressions": 113,
+      "equal_in_order": true
+    },
+    {
+      "html": "nanoscale_devices/chapters/module-57-58.html",
+      "html_expressions": 176,
+      "markdown_expressions": 176,
+      "equal_in_order": true
+    },
+    {
+      "html": "nanoscale_devices/chapters/module-58-60.html",
+      "html_expressions": 168,
+      "markdown_expressions": 168,
+      "equal_in_order": true
+    }
+  ]
+}

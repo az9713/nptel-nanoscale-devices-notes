@@ -1,0 +1,81 @@
+{
+  "scope": "Authored modules covering L50\u201360; caption self-review only",
+  "static": [
+    {
+      "file": "module-57-58.html",
+      "check": "checktex.py",
+      "exit_code": 0,
+      "output": "[checktex] chapters\\module-57-58.html: 107 math segment(s), 0 issue(s)\n"
+    },
+    {
+      "file": "module-57-58.html",
+      "check": "checklt.py",
+      "exit_code": 0,
+      "output": "[checklt] chapters\\module-57-58.html: 0 math segment(s) with raw < or >\n"
+    },
+    {
+      "file": "module-57-58.html",
+      "check": "check_links.py",
+      "exit_code": 0,
+      "output": "[check_links] chapters\\module-57-58.html: 0 internal link(s), 0 broken; 0 unlinked section ref(s)\n"
+    },
+    {
+      "file": "module-57-58.html",
+      "check": "check_svg.py",
+      "exit_code": 0,
+      "output": "[check_svg] chapters\\module-57-58.html: 0 hard issue(s), 0 advisory\n"
+    },
+    {
+      "file": "module-57-58.html",
+      "check": "check_prose.py",
+      "exit_code": 0,
+      "output": "[check_prose] chapters\\module-57-58.html: 0 advisory prose flag(s)\n  (advisory \u2014 verify each; then read every paragraph aloud, generator-script prose included)\n"
+    },
+    {
+      "file": "module-57-58.html",
+      "check": "check_proofs.py",
+      "exit_code": 0,
+      "output": "[check_proofs] chapters\\module-57-58.html: 0 asserted proposition(s) (no adjacent .proof)\n  every proposition/theorem/lemma is proved. (Still eyeball boxed .keyresult siblings \u2014 an unproved sibling law is a judgement call this can't see.)\n"
+    },
+    {
+      "file": "module-57-58.html",
+      "check": "check_code.py",
+      "exit_code": 0,
+      "output": "[check_code] chapters\\module-57-58.html: 0 Python code block(s) checked (pycodestyle); 0 issue(s).\n"
+    }
+  ],
+  "local_links": [],
+  "browser": [
+    {
+      "rendered": 107,
+      "mathErrors": 0,
+      "unhiddenInlineScrollers": 0,
+      "wideInline": 5,
+      "wideDisplay": 0,
+      "blockedOverflow": 0,
+      "pageOverflow": false,
+      "file": "module-57-58.html",
+      "width": 1440,
+      "page_errors": [],
+      "blocked_remote_requests": [],
+      "broken_images": 0
+    },
+    {
+      "rendered": 107,
+      "mathErrors": 0,
+      "unhiddenInlineScrollers": 0,
+      "wideInline": 4,
+      "wideDisplay": 0,
+      "blockedOverflow": 0,
+      "pageOverflow": false,
+      "file": "module-57-58.html",
+      "width": 390,
+      "page_errors": [],
+      "blocked_remote_requests": [],
+      "broken_images": 0
+    }
+  ],
+  "svg": [],
+  "labs": [],
+  "passed": true
+}

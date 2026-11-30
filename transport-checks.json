@@ -1,0 +1,29 @@
+{
+  "parameters_eV": {
+    "Gamma_source": 0.001,
+    "Gamma_drain": 0.0003,
+    "level": 0.05,
+    "mu_source": 0.08,
+    "mu_drain": 0.02
+  },
+  "temperature_K": 300.0,
+  "spin_degeneracy": 2,
+  "stationary_electron_population": 1.2778178528346613,
+  "current_from_rates_A": 5.8046176515351924e-08,
+  "current_from_Landauer_A": 5.804617651535193e-08,
+  "resonance_peak_transmission": 0.7100591715976331,
+  "lifetime_ps": 0.5063168899622359,
+  "transient_example": {
+    "r_source_per_ps": 2.0,
+    "r_drain_per_ps": 0.5,
+    "f_source": 0.8,
+    "f_drain": 0.2,
+    "stationary_occupation": 0.68,
+    "relaxation_ps": 0.4,
+    "source_flux_per_ps": 0.24,
+    "exact_occupation_at_1ps": 0.6241822009357488,
+    "rk4_step_01ps": 0.6241766026547204,
+    "rk4_step_005ps": 0.624181885813875
+  },
+  "all_checks_passed": true
+}

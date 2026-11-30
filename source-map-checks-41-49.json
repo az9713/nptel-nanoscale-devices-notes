@@ -1,0 +1,109 @@
+{
+  "passed": true,
+  "scope": "Actual playlist video IDs and timestamp ranges, with complete sequential caption-reading topic map; not AV verification",
+  "records": [
+    {
+      "module": "module-41-43.html",
+      "complete_caption_read": [
+        41,
+        42,
+        43
+      ],
+      "validated_links": [
+        {
+          "lecture": 41,
+          "seconds": 0.0,
+          "url": "https://www.youtube.com/watch?v=jlMuWSHjMj8"
+        },
+        {
+          "lecture": 42,
+          "seconds": 0.0,
+          "url": "https://www.youtube.com/watch?v=iAYPAEmPaZ8"
+        },
+        {
+          "lecture": 43,
+          "seconds": 0.0,
+          "url": "https://www.youtube.com/watch?v=rwVBQ2UdJec"
+        },
+        {
+          "lecture": 41,
+          "seconds": 632.0,
+          "url": "https://www.youtube.com/watch?v=jlMuWSHjMj8&t=632s"
+        },
+        {
+          "lecture": 42,
+          "seconds": 344.0,
+          "url": "https://www.youtube.com/watch?v=iAYPAEmPaZ8&t=344s"
+        },
+        {
+          "lecture": 42,
+          "seconds": 1389.0,
+          "url": "https://www.youtube.com/watch?v=iAYPAEmPaZ8&t=1389s"
+        },
+        {
+          "lecture": 42,
+          "seconds": 1712.0,
+          "url": "https://www.youtube.com/watch?v=iAYPAEmPaZ8&t=1712s"
+        },
+        {
+          "lecture": 42,
+          "seconds": 879.0,
+          "url": "https://www.youtube.com/watch?v=iAYPAEmPaZ8&t=879s"
+        },
+        {
+          "lecture": 43,
+          "seconds": 591.0,
+          "url": "https://www.youtube.com/watch?v=rwVBQ2UdJec&t=591s"
+        }
+      ]
+    },
+    {
+      "module": "module-44-49.html",
+      "complete_caption_read": [
+        44,
+        45,
+        46,
+        47,
+        48,
+        49
+      ],
+      "validated_links": [
+        {
+          "lecture": 44,
+          "seconds": 280.0,
+          "url": "https://www.youtube.com/watch?v=SaKPdrIz6yo&t=280s"
+        },
+        {
+          "lecture": 45,
+          "seconds": 704.0,
+          "url": "https://www.youtube.com/watch?v=EkibAhAj5WQ&t=704s"
+        },
+        {
+          "lecture": 46,
+          "seconds": 951.0,
+          "url": "https://www.youtube.com/watch?v=E5ZzZr2N_1k&t=951s"
+        },
+        {
+          "lecture": 48,
+          "seconds": 1195.0,
+          "url": "https://www.youtube.com/watch?v=A91244GAkLg&t=1195s"
+        },
+        {
+          "lecture": 49,
+          "seconds": 914.0,
+          "url": "https://www.youtube.com/watch?v=m43gc3LSjck&t=914s"
+        },
+        {
+          "lecture": 47,
+          "seconds": 1453.0,
+          "url": "https://www.youtube.com/watch?v=j1SUwxsJH7E&t=1453s"
+        },
+        {
+          "lecture": 49,
+          "seconds": 1551.0,
+          "url": "https://www.youtube.com/watch?v=m43gc3LSjck&t=1551s"
+        }
+      ]
+    }
+  ]
+}

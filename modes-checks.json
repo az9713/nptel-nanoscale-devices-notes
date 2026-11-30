@@ -1,0 +1,38 @@
+{
+  "mass_fraction": 0.2,
+  "width_nm": 20.0,
+  "energy_above_unconfined_edge_eV": 0.1,
+  "spin_convention": "Orbital mode count excludes spin; current uses 2q/h.",
+  "first_thresholds_eV": [
+    0.004700377026310907,
+    0.018801508105243628,
+    0.042303393236798166,
+    0.07520603242097451,
+    0.11750942565777268,
+    0.16921357294719266,
+    0.23031847428923444,
+    0.30082412968389804
+  ],
+  "finite_difference_thresholds_eV": [
+    0.004700334356902132,
+    0.018800825402143798,
+    0.04229993711509282,
+    0.07519510964727773,
+    0.11748275960122345,
+    0.16915828042090775,
+    0.2302160428933817,
+    0.30064939576215416
+  ],
+  "exact_orbital_modes": 4,
+  "continuum_orbital_modes": 4.612471041413903,
+  "angular_population_mean_cosine": 0.6366197764073388,
+  "injection_weighted_dwell_in_L_over_v": 1.5707963168271946,
+  "rectangle_cross_section_nm": [
+    20.0,
+    15.0
+  ],
+  "rectangle_exact_modes": 9,
+  "rectangle_continuum_modes": 12.531944123861086,
+  "conductance_at_unit_transmission_S": 0.00030992366919454595,
+  "all_checks_passed": true
+}

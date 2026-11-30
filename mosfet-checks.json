@@ -1,0 +1,54 @@
+{
+  "passed": true,
+  "parameters": {
+    "T_K": 300.0,
+    "mass_me": 0.2,
+    "width_m": 1e-06,
+    "barrier_eV": ".30-.55*Vg (no charge feedback)",
+    "VDD": 0.8,
+    "load_ohm": 15000.0
+  },
+  "load_point": {
+    "VG": 0.45,
+    "VD": 0.4080131210880923,
+    "I_A": 2.6132458594131995e-05,
+    "gm_S": 0.0005324172278067142,
+    "gds_S": 1.4777845017566876e-10,
+    "analytic_gain": -7.9862407141865805,
+    "finite_difference_gain": -7.9862407141334515,
+    "transverse_integral_A": 2.613245859413199e-05
+  },
+  "charge_flux_checks": [
+    {
+      "vd": 0,
+      "direct_A": 0.0,
+      "charge_eliminated_A": 0.0
+    },
+    {
+      "vd": 0.001,
+      "direct_A": 7.313521285047992e-07,
+      "charge_eliminated_A": 7.313521285047993e-07
+    },
+    {
+      "vd": 0.025,
+      "direct_A": 1.1946505602037167e-05,
+      "charge_eliminated_A": 1.1946505602037163e-05
+    },
+    {
+      "vd": 0.1,
+      "direct_A": 1.8872169250626543e-05,
+      "charge_eliminated_A": 1.8872169250626543e-05
+    },
+    {
+      "vd": 0.3,
+      "direct_A": 1.9274772692903753e-05,
+      "charge_eliminated_A": 1.9274772692903753e-05
+    }
+  ],
+  "subthreshold": {
+    "alpha_g": 0.75,
+    "alpha_d": 0.06,
+    "swing_V_per_decade": 0.07936857244310888,
+    "DIBL_V_per_V": 0.08
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "passed": true,
+  "triangular": {
+    "field_V_m": 10000000.0,
+    "normal_mass_me": 0.9,
+    "airy_levels_eV": [
+      0.03782317081411558,
+      0.06613007144715823,
+      0.08930516897277256
+    ],
+    "grid_max_errors_eV": [
+      4.082324899858103e-05,
+      1.0226470087734696e-05
+    ],
+    "refinement_ratio": 3.991919855859466
+  },
+  "box_example": {
+    "thickness_nm": 5,
+    "heavy_ground_eV": 0.01671245164910545,
+    "light_ground_eV": 0.0791642446536574
+  },
+  "valley_repopulation": [
+    {
+      "upper_valley_shift_eV": 0,
+      "mu_eV": -0.029543376958455183,
+      "populations_m2": [
+        7354142372354987.0,
+        1322928813822533.8,
+        1322928813822533.8
+      ],
+      "normal_valley_fraction": 0.7354142372354987,
+      "equal_tau_conductivity_mass_me": 0.21213984420507545
+    },
+    {
+      "upper_valley_shift_eV": 0.05,
+      "mu_eV": -0.022421430299638015,
+      "populations_m2": [
+        9493183821627414.0,
+        253408089186026.38,
+        253408089186026.38
+      ],
+      "normal_valley_fraction": 0.9493183821627414,
+      "equal_tau_conductivity_mass_me": 0.19387578686774487
+    }
+  ],
+  "limits": "Strain represented only by a chosen valley-edge shift; masses and relaxation times held fixed. Not a microscopic strain or scattering calculation."
+}

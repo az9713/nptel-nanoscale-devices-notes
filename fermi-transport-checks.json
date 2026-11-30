@@ -1,0 +1,54 @@
+{
+  "passed": true,
+  "fermi_integral_checks": [
+    {
+      "eta": -8,
+      "direct_mode_average": 0.0002972255116779888,
+      "special_function": 0.0002972255116780053,
+      "derivative": 0.00033538307586471975
+    },
+    {
+      "eta": -3,
+      "direct_mode_average": 0.042629850616632825,
+      "special_function": 0.042629850616634414,
+      "derivative": 0.048102635404612126
+    },
+    {
+      "eta": 0,
+      "direct_mode_average": 0.5360774649700896,
+      "special_function": 0.5360774649700956,
+      "derivative": 0.6048986436207882
+    },
+    {
+      "eta": 3,
+      "direct_mode_average": 1.6426083914438845,
+      "special_function": 1.6426083914438558,
+      "derivative": 1.8534850885076892
+    },
+    {
+      "eta": 10,
+      "direct_mode_average": 3.14856862226677,
+      "special_function": 3.1485686222669234,
+      "derivative": 3.552779239530679
+    }
+  ],
+  "fixed_density_example": {
+    "mass_me": 0.2,
+    "width_m": 1e-06,
+    "density_m2": 1e+16,
+    "temperature_K": 300,
+    "eta": -0.5296187748653561,
+    "conductance_S": 0.003398270659224882,
+    "zero_temperature_conductance_S": 0.0061820827669425696
+  },
+  "mobility_counterexample": {
+    "equal_weight_lambda": [
+      1,
+      9
+    ],
+    "L": 3.0,
+    "actual": 1.5,
+    "harmonic_of_averages": 1.875,
+    "overestimate_fraction": 0.25
+  }
+}

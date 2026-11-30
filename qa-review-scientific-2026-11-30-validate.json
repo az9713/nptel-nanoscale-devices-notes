@@ -1,0 +1,613 @@
+{
+  "scope": "Separate AI scientific review 2026-11-30: scripts/validate_topup.py rerun on the 8 chapters changed by the review, on their final bytes. Receipt renamed from qa-topup-2026-11-30.json; the author receipt was restored unchanged.",
+  "static": [
+    {
+      "file": "module-08-14.html",
+      "check": "checktex.py",
+      "exit_code": 0,
+      "output": "[checktex] chapters\\module-08-14.html: 159 math segment(s), 0 issue(s)\n"
+    },
+    {
+      "file": "module-08-14.html",
+      "check": "checklt.py",
+      "exit_code": 0,
+      "output": "[checklt] chapters\\module-08-14.html: 0 math segment(s) with raw < or >\n"
+    },
+    {
+      "file": "module-08-14.html",
+      "check": "check_links.py",
+      "exit_code": 0,
+      "output": "[check_links] chapters\\module-08-14.html: 0 internal link(s), 0 broken; 0 unlinked section ref(s)\n"
+    },
+    {
+      "file": "module-08-14.html",
+      "check": "check_svg.py",
+      "exit_code": 0,
+      "output": "[check_svg] chapters\\module-08-14.html: 0 hard issue(s), 0 advisory\n"
+    },
+    {
+      "file": "module-08-14.html",
+      "check": "check_prose.py",
+      "exit_code": 0,
+      "output": "[check_prose] chapters\\module-08-14.html: 0 advisory prose flag(s)\n  (advisory \u2014 verify each; then read every paragraph aloud, generator-script prose included)\n"
+    },
+    {
+      "file": "module-08-14.html",
+      "check": "check_proofs.py",
+      "exit_code": 0,
+      "output": "[check_proofs] chapters\\module-08-14.html: 0 asserted proposition(s) (no adjacent .proof)\n  every proposition/theorem/lemma is proved. (Still eyeball boxed .keyresult siblings \u2014 an unproved sibling law is a judgement call this can't see.)\n"
+    },
+    {
+      "file": "module-08-14.html",
+      "check": "check_code.py",
+      "exit_code": 0,
+      "output": "[check_code] chapters\\module-08-14.html: 0 Python code block(s) checked (pycodestyle); 0 issue(s).\n"
+    },
+    {
+      "file": "module-17-20.html",
+      "check": "checktex.py",
+      "exit_code": 0,
+      "output": "[checktex] chapters\\module-17-20.html: 133 math segment(s), 0 issue(s)\n"
+    },
+    {
+      "file": "module-17-20.html",
+      "check": "checklt.py",
+      "exit_code": 0,
+      "output": "[checklt] chapters\\module-17-20.html: 0 math segment(s) with raw < or >\n"
+    },
+    {
+      "file": "module-17-20.html",
+      "check": "check_links.py",
+      "exit_code": 0,
+      "output": "[check_links] chapters\\module-17-20.html: 0 internal link(s), 0 broken; 0 unlinked section ref(s)\n"
+    },
+    {
+      "file": "module-17-20.html",
+      "check": "check_svg.py",
+      "exit_code": 0,
+      "output": "[check_svg] chapters\\module-17-20.html: 0 hard issue(s), 0 advisory\n"
+    },
+    {
+      "file": "module-17-20.html",
+      "check": "check_prose.py",
+      "exit_code": 0,
+      "output": "[check_prose] chapters\\module-17-20.html: 0 advisory prose flag(s)\n  (advisory \u2014 verify each; then read every paragraph aloud, generator-script prose included)\n"
+    },
+    {
+      "file": "module-17-20.html",
+      "check": "check_proofs.py",
+      "exit_code": 0,
+      "output": "[check_proofs] chapters\\module-17-20.html: 0 asserted proposition(s) (no adjacent .proof)\n  every proposition/theorem/lemma is proved. (Still eyeball boxed .keyresult siblings \u2014 an unproved sibling law is a judgement call this can't see.)\n"
+    },
+    {
+      "file": "module-17-20.html",
+      "check": "check_code.py",
+      "exit_code": 0,
+      "output": "[check_code] chapters\\module-17-20.html: 0 Python code block(s) checked (pycodestyle); 0 issue(s).\n"
+    },
+    {
+      "file": "module-28-32.html",
+      "check": "checktex.py",
+      "exit_code": 0,
+      "output": "[checktex] chapters\\module-28-32.html: 166 math segment(s), 0 issue(s)\n"
+    },
+    {
+      "file": "module-28-32.html",
+      "check": "checklt.py",
+      "exit_code": 0,
+      "output": "[checklt] chapters\\module-28-32.html: 0 math segment(s) with raw < or >\n"
+    },
+    {
+      "file": "module-28-32.html",
+      "check": "check_links.py",
+      "exit_code": 0,
+      "output": "[check_links] chapters\\module-28-32.html: 0 internal link(s), 0 broken; 0 unlinked section ref(s)\n"
+    },
+    {
+      "file": "module-28-32.html",
+      "check": "check_svg.py",
+      "exit_code": 0,
+      "output": "[check_svg] chapters\\module-28-32.html: 0 hard issue(s), 0 advisory\n"
+    },
+    {
+      "file": "module-28-32.html",
+      "check": "check_prose.py",
+      "exit_code": 0,
+      "output": "[check_prose] chapters\\module-28-32.html: 0 advisory prose flag(s)\n  (advisory \u2014 verify each; then read every paragraph aloud, generator-script prose included)\n"
+    },
+    {
+      "file": "module-28-32.html",
+      "check": "check_proofs.py",
+      "exit_code": 0,
+      "output": "[check_proofs] chapters\\module-28-32.html: 0 asserted proposition(s) (no adjacent .proof)\n  every proposition/theorem/lemma is proved. (Still eyeball boxed .keyresult siblings \u2014 an unproved sibling law is a judgement call this can't see.)\n"
+    },
+    {
+      "file": "module-28-32.html",
+      "check": "check_code.py",
+      "exit_code": 0,
+      "output": "[check_code] chapters\\module-28-32.html: 0 Python code block(s) checked (pycodestyle); 0 issue(s).\n"
+    },
+    {
+      "file": "module-35-37.html",
+      "check": "checktex.py",
+      "exit_code": 0,
+      "output": "[checktex] chapters\\module-35-37.html: 99 math segment(s), 0 issue(s)\n"
+    },
+    {
+      "file": "module-35-37.html",
+      "check": "checklt.py",
+      "exit_code": 0,
+      "output": "[checklt] chapters\\module-35-37.html: 0 math segment(s) with raw < or >\n"
+    },
+    {
+      "file": "module-35-37.html",
+      "check": "check_links.py",
+      "exit_code": 0,
+      "output": "[check_links] chapters\\module-35-37.html: 0 internal link(s), 0 broken; 0 unlinked section ref(s)\n"
+    },
+    {
+      "file": "module-35-37.html",
+      "check": "check_svg.py",
+      "exit_code": 0,
+      "output": "[check_svg] chapters\\module-35-37.html: 0 hard issue(s), 0 advisory\n"
+    },
+    {
+      "file": "module-35-37.html",
+      "check": "check_prose.py",
+      "exit_code": 0,
+      "output": "[check_prose] chapters\\module-35-37.html: 0 advisory prose flag(s)\n  (advisory \u2014 verify each; then read every paragraph aloud, generator-script prose included)\n"
+    },
+    {
+      "file": "module-35-37.html",
+      "check": "check_proofs.py",
+      "exit_code": 0,
+      "output": "[check_proofs] chapters\\module-35-37.html: 0 asserted proposition(s) (no adjacent .proof)\n  every proposition/theorem/lemma is proved. (Still eyeball boxed .keyresult siblings \u2014 an unproved sibling law is a judgement call this can't see.)\n"
+    },
+    {
+      "file": "module-35-37.html",
+      "check": "check_code.py",
+      "exit_code": 0,
+      "output": "[check_code] chapters\\module-35-37.html: 0 Python code block(s) checked (pycodestyle); 0 issue(s).\n"
+    },
+    {
+      "file": "module-44-49.html",
+      "check": "checktex.py",
+      "exit_code": 0,
+      "output": "[checktex] chapters\\module-44-49.html: 161 math segment(s), 0 issue(s)\n"
+    },
+    {
+      "file": "module-44-49.html",
+      "check": "checklt.py",
+      "exit_code": 0,
+      "output": "[checklt] chapters\\module-44-49.html: 0 math segment(s) with raw < or >\n"
+    },
+    {
+      "file": "module-44-49.html",
+      "check": "check_links.py",
+      "exit_code": 0,
+      "output": "[check_links] chapters\\module-44-49.html: 0 internal link(s), 0 broken; 0 unlinked section ref(s)\n"
+    },
+    {
+      "file": "module-44-49.html",
+      "check": "check_svg.py",
+      "exit_code": 0,
+      "output": "[check_svg] chapters\\module-44-49.html: 0 hard issue(s), 0 advisory\n"
+    },
+    {
+      "file": "module-44-49.html",
+      "check": "check_prose.py",
+      "exit_code": 0,
+      "output": "[check_prose] chapters\\module-44-49.html: 0 advisory prose flag(s)\n  (advisory \u2014 verify each; then read every paragraph aloud, generator-script prose included)\n"
+    },
+    {
+      "file": "module-44-49.html",
+      "check": "check_proofs.py",
+      "exit_code": 0,
+      "output": "[check_proofs] chapters\\module-44-49.html: 0 asserted proposition(s) (no adjacent .proof)\n  every proposition/theorem/lemma is proved. (Still eyeball boxed .keyresult siblings \u2014 an unproved sibling law is a judgement call this can't see.)\n"
+    },
+    {
+      "file": "module-44-49.html",
+      "check": "check_code.py",
+      "exit_code": 0,
+      "output": "[check_code] chapters\\module-44-49.html: 0 Python code block(s) checked (pycodestyle); 0 issue(s).\n"
+    },
+    {
+      "file": "module-50-53.html",
+      "check": "checktex.py",
+      "exit_code": 0,
+      "output": "[checktex] chapters\\module-50-53.html: 145 math segment(s), 0 issue(s)\n"
+    },
+    {
+      "file": "module-50-53.html",
+      "check": "checklt.py",
+      "exit_code": 0,
+      "output": "[checklt] chapters\\module-50-53.html: 0 math segment(s) with raw < or >\n"
+    },
+    {
+      "file": "module-50-53.html",
+      "check": "check_links.py",
+      "exit_code": 0,
+      "output": "[check_links] chapters\\module-50-53.html: 0 internal link(s), 0 broken; 0 unlinked section ref(s)\n"
+    },
+    {
+      "file": "module-50-53.html",
+      "check": "check_svg.py",
+      "exit_code": 0,
+      "output": "[check_svg] chapters\\module-50-53.html: 0 hard issue(s), 0 advisory\n"
+    },
+    {
+      "file": "module-50-53.html",
+      "check": "check_prose.py",
+      "exit_code": 0,
+      "output": "[check_prose] chapters\\module-50-53.html: 0 advisory prose flag(s)\n  (advisory \u2014 verify each; then read every paragraph aloud, generator-script prose included)\n"
+    },
+    {
+      "file": "module-50-53.html",
+      "check": "check_proofs.py",
+      "exit_code": 0,
+      "output": "[check_proofs] chapters\\module-50-53.html: 0 asserted proposition(s) (no adjacent .proof)\n  every proposition/theorem/lemma is proved. (Still eyeball boxed .keyresult siblings \u2014 an unproved sibling law is a judgement call this can't see.)\n"
+    },
+    {
+      "file": "module-50-53.html",
+      "check": "check_code.py",
+      "exit_code": 0,
+      "output": "[check_code] chapters\\module-50-53.html: 0 Python code block(s) checked (pycodestyle); 0 issue(s).\n"
+    },
+    {
+      "file": "module-54-56.html",
+      "check": "checktex.py",
+      "exit_code": 0,
+      "output": "[checktex] chapters\\module-54-56.html: 116 math segment(s), 0 issue(s)\n"
+    },
+    {
+      "file": "module-54-56.html",
+      "check": "checklt.py",
+      "exit_code": 0,
+      "output": "[checklt] chapters\\module-54-56.html: 0 math segment(s) with raw < or >\n"
+    },
+    {
+      "file": "module-54-56.html",
+      "check": "check_links.py",
+      "exit_code": 0,
+      "output": "[check_links] chapters\\module-54-56.html: 0 internal link(s), 0 broken; 0 unlinked section ref(s)\n"
+    },
+    {
+      "file": "module-54-56.html",
+      "check": "check_svg.py",
+      "exit_code": 0,
+      "output": "[check_svg] chapters\\module-54-56.html: 0 hard issue(s), 0 advisory\n"
+    },
+    {
+      "file": "module-54-56.html",
+      "check": "check_prose.py",
+      "exit_code": 0,
+      "output": "[check_prose] chapters\\module-54-56.html: 0 advisory prose flag(s)\n  (advisory \u2014 verify each; then read every paragraph aloud, generator-script prose included)\n"
+    },
+    {
+      "file": "module-54-56.html",
+      "check": "check_proofs.py",
+      "exit_code": 0,
+      "output": "[check_proofs] chapters\\module-54-56.html: 0 asserted proposition(s) (no adjacent .proof)\n  every proposition/theorem/lemma is proved. (Still eyeball boxed .keyresult siblings \u2014 an unproved sibling law is a judgement call this can't see.)\n"
+    },
+    {
+      "file": "module-54-56.html",
+      "check": "check_code.py",
+      "exit_code": 0,
+      "output": "[check_code] chapters\\module-54-56.html: 0 Python code block(s) checked (pycodestyle); 0 issue(s).\n"
+    },
+    {
+      "file": "module-57-58.html",
+      "check": "checktex.py",
+      "exit_code": 0,
+      "output": "[checktex] chapters\\module-57-58.html: 179 math segment(s), 0 issue(s)\n"
+    },
+    {
+      "file": "module-57-58.html",
+      "check": "checklt.py",
+      "exit_code": 0,
+      "output": "[checklt] chapters\\module-57-58.html: 0 math segment(s) with raw < or >\n"
+    },
+    {
+      "file": "module-57-58.html",
+      "check": "check_links.py",
+      "exit_code": 0,
+      "output": "[check_links] chapters\\module-57-58.html: 0 internal link(s), 0 broken; 0 unlinked section ref(s)\n"
+    },
+    {
+      "file": "module-57-58.html",
+      "check": "check_svg.py",
+      "exit_code": 0,
+      "output": "[check_svg] chapters\\module-57-58.html: 0 hard issue(s), 0 advisory\n"
+    },
+    {
+      "file": "module-57-58.html",
+      "check": "check_prose.py",
+      "exit_code": 0,
+      "output": "[check_prose] chapters\\module-57-58.html: 0 advisory prose flag(s)\n  (advisory \u2014 verify each; then read every paragraph aloud, generator-script prose included)\n"
+    },
+    {
+      "file": "module-57-58.html",
+      "check": "check_proofs.py",
+      "exit_code": 0,
+      "output": "[check_proofs] chapters\\module-57-58.html: 0 asserted proposition(s) (no adjacent .proof)\n  every proposition/theorem/lemma is proved. (Still eyeball boxed .keyresult siblings \u2014 an unproved sibling law is a judgement call this can't see.)\n"
+    },
+    {
+      "file": "module-57-58.html",
+      "check": "check_code.py",
+      "exit_code": 0,
+      "output": "[check_code] chapters\\module-57-58.html: 0 Python code block(s) checked (pycodestyle); 0 issue(s).\n"
+    }
+  ],
+  "local_links": [],
+  "browser": [
+    {
+      "rendered": 159,
+      "mathErrors": 0,
+      "unhiddenInlineScrollers": 0,
+      "wideInline": 19,
+      "wideDisplay": 0,
+      "blockedOverflow": 0,
+      "pageOverflow": false,
+      "file": "module-08-14.html",
+      "width": 1440,
+      "page_errors": [],
+      "blocked_remote_requests": [],
+      "details_total": 6,
+      "details_open": 6,
+      "broken_images": 0
+    },
+    {
+      "rendered": 159,
+      "mathErrors": 0,
+      "unhiddenInlineScrollers": 0,
+      "wideInline": 17,
+      "wideDisplay": 0,
+      "blockedOverflow": 0,
+      "pageOverflow": false,
+      "file": "module-08-14.html",
+      "width": 390,
+      "page_errors": [],
+      "blocked_remote_requests": [],
+      "details_total": 6,
+      "details_open": 6,
+      "broken_images": 0
+    },
+    {
+      "rendered": 133,
+      "mathErrors": 0,
+      "unhiddenInlineScrollers": 0,
+      "wideInline": 12,
+      "wideDisplay": 0,
+      "blockedOverflow": 0,
+      "pageOverflow": false,
+      "file": "module-17-20.html",
+      "width": 1440,
+      "page_errors": [],
+      "blocked_remote_requests": [],
+      "details_total": 6,
+      "details_open": 6,
+      "broken_images": 0
+    },
+    {
+      "rendered": 133,
+      "mathErrors": 0,
+      "unhiddenInlineScrollers": 0,
+      "wideInline": 12,
+      "wideDisplay": 0,
+      "blockedOverflow": 0,
+      "pageOverflow": false,
+      "file": "module-17-20.html",
+      "width": 390,
+      "page_errors": [],
+      "blocked_remote_requests": [],
+      "details_total": 6,
+      "details_open": 6,
+      "broken_images": 0
+    },
+    {
+      "rendered": 166,
+      "mathErrors": 0,
+      "unhiddenInlineScrollers": 0,
+      "wideInline": 20,
+      "wideDisplay": 0,
+      "blockedOverflow": 0,
+      "pageOverflow": false,
+      "file": "module-28-32.html",
+      "width": 1440,
+      "page_errors": [],
+      "blocked_remote_requests": [],
+      "details_total": 6,
+      "details_open": 6,
+      "broken_images": 0
+    },
+    {
+      "rendered": 166,
+      "mathErrors": 0,
+      "unhiddenInlineScrollers": 0,
+      "wideInline": 17,
+      "wideDisplay": 0,
+      "blockedOverflow": 0,
+      "pageOverflow": false,
+      "file": "module-28-32.html",
+      "width": 390,
+      "page_errors": [],
+      "blocked_remote_requests": [],
+      "details_total": 6,
+      "details_open": 6,
+      "broken_images": 0
+    },
+    {
+      "rendered": 99,
+      "mathErrors": 0,
+      "unhiddenInlineScrollers": 0,
+      "wideInline": 7,
+      "wideDisplay": 0,
+      "blockedOverflow": 0,
+      "pageOverflow": false,
+      "file": "module-35-37.html",
+      "width": 1440,
+      "page_errors": [],
+      "blocked_remote_requests": [],
+      "details_total": 6,
+      "details_open": 6,
+      "broken_images": 0
+    },
+    {
+      "rendered": 99,
+      "mathErrors": 0,
+      "unhiddenInlineScrollers": 0,
+      "wideInline": 7,
+      "wideDisplay": 0,
+      "blockedOverflow": 0,
+      "pageOverflow": false,
+      "file": "module-35-37.html",
+      "width": 390,
+      "page_errors": [],
+      "blocked_remote_requests": [],
+      "details_total": 6,
+      "details_open": 6,
+      "broken_images": 0
+    },
+    {
+      "rendered": 161,
+      "mathErrors": 0,
+      "unhiddenInlineScrollers": 0,
+      "wideInline": 19,
+      "wideDisplay": 0,
+      "blockedOverflow": 0,
+      "pageOverflow": false,
+      "file": "module-44-49.html",
+      "width": 1440,
+      "page_errors": [],
+      "blocked_remote_requests": [],
+      "details_total": 6,
+      "details_open": 6,
+      "broken_images": 0
+    },
+    {
+      "rendered": 161,
+      "mathErrors": 0,
+      "unhiddenInlineScrollers": 0,
+      "wideInline": 13,
+      "wideDisplay": 0,
+      "blockedOverflow": 0,
+      "pageOverflow": false,
+      "file": "module-44-49.html",
+      "width": 390,
+      "page_errors": [],
+      "blocked_remote_requests": [],
+      "details_total": 6,
+      "details_open": 6,
+      "broken_images": 0
+    },
+    {
+      "rendered": 145,
+      "mathErrors": 0,
+      "unhiddenInlineScrollers": 0,
+      "wideInline": 11,
+      "wideDisplay": 0,
+      "blockedOverflow": 0,
+      "pageOverflow": false,
+      "file": "module-50-53.html",
+      "width": 1440,
+      "page_errors": [],
+      "blocked_remote_requests": [],
+      "details_total": 6,
+      "details_open": 6,
+      "broken_images": 0
+    },
+    {
+      "rendered": 145,
+      "mathErrors": 0,
+      "unhiddenInlineScrollers": 0,
+      "wideInline": 11,
+      "wideDisplay": 0,
+      "blockedOverflow": 0,
+      "pageOverflow": false,
+      "file": "module-50-53.html",
+      "width": 390,
+      "page_errors": [],
+      "blocked_remote_requests": [],
+      "details_total": 6,
+      "details_open": 6,
+      "broken_images": 0
+    },
+    {
+      "rendered": 116,
+      "mathErrors": 0,
+      "unhiddenInlineScrollers": 0,
+      "wideInline": 9,
+      "wideDisplay": 0,
+      "blockedOverflow": 0,
+      "pageOverflow": false,
+      "file": "module-54-56.html",
+      "width": 1440,
+      "page_errors": [],
+      "blocked_remote_requests": [],
+      "details_total": 6,
+      "details_open": 6,
+      "broken_images": 0
+    },
+    {
+      "rendered": 116,
+      "mathErrors": 0,
+      "unhiddenInlineScrollers": 0,
+      "wideInline": 8,
+      "wideDisplay": 0,
+      "blockedOverflow": 0,
+      "pageOverflow": false,
+      "file": "module-54-56.html",
+      "width": 390,
+      "page_errors": [],
+      "blocked_remote_requests": [],
+      "details_total": 6,
+      "details_open": 6,
+      "broken_images": 0
+    },
+    {
+      "rendered": 179,
+      "mathErrors": 0,
+      "unhiddenInlineScrollers": 0,
+      "wideInline": 10,
+      "wideDisplay": 0,
+      "blockedOverflow": 0,
+      "pageOverflow": false,
+      "file": "module-57-58.html",
+      "width": 1440,
+      "page_errors": [],
+      "blocked_remote_requests": [],
+      "details_total": 6,
+      "details_open": 6,
+      "broken_images": 0
+    },
+    {
+      "rendered": 179,
+      "mathErrors": 0,
+      "unhiddenInlineScrollers": 0,
+      "wideInline": 7,
+      "wideDisplay": 0,
+      "blockedOverflow": 0,
+      "pageOverflow": false,
+      "file": "module-57-58.html",
+      "width": 390,
+      "page_errors": [],
+      "blocked_remote_requests": [],
+      "details_total": 6,
+      "details_open": 6,
+      "broken_images": 0
+    }
+  ],
+  "labs": [
+    {
+      "script": "scaling_lab.py",
+      "exit_code": 0,
+      "output": "{\n  \"model\": \"Independent constant-rate scattering per distance; fixed-area similarity scaling\",\n  \"seed\": 20261130,\n  \"samples\": 400000,\n  \"survival\": [\n    {\n      \"L_nm\": 10.0,\n      \"monte_carlo\": 0.9046475,\n      \"closed_form\": 0.9048374180359595,\n      \"standard_error\": 0.00046396838512440094\n    },\n    {\n      \"L_nm\": 69.31471805599453,\n      \"monte_carlo\": 0.4997825,\n      \"closed_form\": 0.5,\n      \"standard_error\": 0.0007905694150420948\n    },\n    {\n      \"L_nm\": 300.0,\n      \"monte_carlo\": 0.0499275,\n      \"closed_form\": 0.049787068367863944,\n      \"standard_error\": 0.00034390520565701527\n    }\n  ],\n  \"mean_free_flight_nm\": {\n    \"monte_carlo\": 100.09307211082019,\n    \"model\": 100.0\n  },\n  \"rk4_survival\": {\n    \"L10\": 0.9048374180359602,\n    \"L1000\": 4.539992976485932e-05\n  },\n  \"two_mechanisms\": {\n    \"lambda1_nm\": 100.0,\n    \"lambda2_nm\": 50.0,\n    \"combined_nm\": 33.333333333333336,\n    \"P0_10nm\": 0.7408182206817179,\n    \"monte_carlo\": 0.740455,\n    \"mean_flight_mc\": 33.32531754469365\n  },\n  \"scaling\": {\n    \"s_double\": 0.7071067811865475,\n    \"s_four\": 0.5,\n    \"box_sites\": 100000,\n    \"ten_year_growth\": {\n      \"1.5\": 101.59366732596479,\n      \"2.0\": 32.0\n    },\n    \"ten_year_length_factor\": {\n      \"1.5\": 0.09921256574801246,\n      \"2.0\": 0.1767766952966369\n    },\n    \"years_for_1000x_at_2yr\": 19.931568569324174\n  },\n  \"limits\": \"Teaching model: no backscattering geometry, energy dependence or device transmission; similarity scaling assumes fixed area and packing efficiency.\"\n}\n"
+    },
+    {
+      "script": "exercise_checks.py",
+      "exit_code": 0,
+      "output": "\": {\n        \"f\": 0.0066928509242848554,\n        \"A\": 0.04017960311054235,\n        \"ratio\": 6.003361432233846,\n        \"uV_per_K\": 517.3296615466825\n      }\n    }\n  },\n  \"module-57-58\": {\n    \"step\": {\n      \"0\": {\n        \"m\": [\n          0.5,\n          0.6931471805599452,\n          1.6449340668482264\n        ],\n        \"G\": 3.8740458649318244e-05,\n        \"S\": -0.0001194616050920273,\n        \"lorenz\": 1.368056078023648,\n        \"kappa\": 1.1806894715643883e-10,\n        \"ZT\": 1.4047757884670462\n      },\n      \"2\": {\n        \"m\": [\n          0.11920292202211737,\n          0.3653338550872072,\n          1.2465487016892092\n        ],\n        \"G\": 9.235951742951489e-06,\n        \"S\": -0.0002641045645379891,\n        \"lorenz\": 1.0643299133009272,\n        \"kappa\": 2.1899033905938793e-11,\n        \"ZT\": 8.825305911103603\n      }\n    },\n    \"filter_ZT\": 2.731898788517609,\n    \"Pmax_pW\": 0.14409942258467814,\n    \"peltier_vs_joule\": {\n      \"I_nA\": 16.5885,\n      \"peltier_nW\": 0.9276554616,\n      \"joule_pW\": 16.588499999999996,\n      \"Qmax_nW\": 25.937988830705283\n    }\n  },\n  \"module-58-60\": {\n    \"onsets_eta025\": {\n      \"positive\": {\n        \"LUMO\": 0.4,\n        \"HOMO\": 0.26666666666666666\n      },\n      \"negative\": {\n        \"LUMO\": 0.13333333333333333,\n        \"HOMO\": 0.8\n      }\n    },\n    \"I_free_nA\": 97.36539223151789,\n    \"I_blockade_nA\": 54.0918845730655,\n    \"dimer\": {\n      \"1.0\": {\n        \"E0\": -0.8595233886152185,\n        \"nL\": 0.9362577438350907,\n        \"dv_s\": 0.12774429381373986,\n        \"ks_gap\": 2.0040754987280223,\n        \"singlet_gap\": 4.28538214744715,\n        \"triplet_gap\": 0.8595233886152185,\n        \"nL_noninteracting\": 0.5527864045000421\n      },\n      \"2.0\": {\n        \"E0\": -0.9623886081840312,\n        \"nL\": 0.8529401825942207,\n        \"dv_s\": 0.297352570748019,\n        \"ks_gap\": 2.0219838157934045,\n        \"singlet_gap\": 3.5846042431159946,\n        \"triplet_gap\": 0.9623886081840312,\n        \"nL_noninteracting\": 0.29289321881345254\n      }\n    }\n  }\n}\n"
+    }
+  ],
+  "passed": true
+}

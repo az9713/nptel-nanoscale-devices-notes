@@ -1,0 +1,433 @@
+{
+  "scope": "Separate AI scientific editorial pass; not human expert certification or formal verification.",
+  "date": "2026-11-30",
+  "reviewer": "separate AI reviewer (Opus 5.5, four parallel read-only instances plus a coordinating instance); not the course author",
+  "report": "qa-review-scientific-2026-11-30.md",
+  "report_sha256": "eb0ff26b30a7692f69143a1cb7b647d3ffc6c2d62338a1296f2e2f0559e37144",
+  "files": [
+    {
+      "path": "chapters/lecture-01.html",
+      "sha256": "8f8c6aeebfd98f99001730091b46da928df35304889e8836aa06b6687cff9ba2",
+      "report": "qa-review-scientific-2026-11-30.md",
+      "report_sha256": "eb0ff26b30a7692f69143a1cb7b647d3ffc6c2d62338a1296f2e2f0559e37144",
+      "reviewed_sha256": "3624d62089cb0309de16925d2d805903edd05f71660a3918420ad548e90880ab",
+      "post_review_change": "2026-11-30 packaging for the standalone GitHub Pages repository: MathJax src repointed to the bundled ../assets/mathjax-tex-svg.js; footer link to the private local transcript removed (transcripts are not published); no teaching text changed; 2026-11-30 link pass: Datta LNE course-site copy -> DOI 10.1142/8029; Moore 1965 course-reading copy -> DOI of the 1998 Proc. IEEE reprint, with a reprint note; coverage.md links -> source-map.html; no other change"
+    },
+    {
+      "path": "chapters/lecture-02.html",
+      "sha256": "9fbeb3e95031265b28aa03c793238c6648e0bc0eea0ad536bb400bd364044349",
+      "report": "qa-review-scientific-2026-11-30.md",
+      "report_sha256": "eb0ff26b30a7692f69143a1cb7b647d3ffc6c2d62338a1296f2e2f0559e37144",
+      "reviewed_sha256": "f08e167e7fab79aa16be97a49a6be5b3e3ebaf30911f763384d2de1f009b7db5",
+      "post_review_change": "2026-11-30 packaging for the standalone GitHub Pages repository: MathJax src repointed to the bundled ../assets/mathjax-tex-svg.js; footer link to the private local transcript removed (transcripts are not published); no teaching text changed; 2026-11-30 link pass: Datta LNE course-site copy -> DOI 10.1142/8029; coverage.md links -> source-map.html; no other change"
+    },
+    {
+      "path": "chapters/lecture-03.html",
+      "sha256": "21688f6f87703795ea073615cee7dd5ebae67dfe4aba68bd766968dfda00f5c1",
+      "report": "qa-review-scientific-2026-11-30.md",
+      "report_sha256": "eb0ff26b30a7692f69143a1cb7b647d3ffc6c2d62338a1296f2e2f0559e37144",
+      "reviewed_sha256": "a57a2be00eb9d4d7a3ce20e89756e77653c4cc30f965457c87076541a59e084d",
+      "post_review_change": "2026-11-30 packaging for the standalone GitHub Pages repository: MathJax src repointed to the bundled ../assets/mathjax-tex-svg.js; footer link to the private local transcript removed (transcripts are not published); no teaching text changed"
+    },
+    {
+      "path": "chapters/module-04-07.html",
+      "sha256": "3199fbd3927ed6e44583cf4925affda35f5b3339fd1f22089ff35f39854d58c4",
+      "report": "qa-review-scientific-2026-11-30.md",
+      "report_sha256": "eb0ff26b30a7692f69143a1cb7b647d3ffc6c2d62338a1296f2e2f0559e37144",
+      "reviewed_sha256": "f1a80e7e77247a6aca813c5bae7d5b210e2b0052055de4f60684b2bb54febf97",
+      "post_review_change": "2026-11-30 packaging for the standalone GitHub Pages repository: MathJax src repointed from the parent collection folder to the bundled ../assets/mathjax-tex-svg.js; CRLF line endings converted to LF; no teaching text changed; 2026-11-30 link pass: Kronig-Penney 1931 third-party copy -> DOI 10.1098/rspa.1931.0019; coverage.md links -> source-map.html; no other change"
+    },
+    {
+      "path": "chapters/module-08-14.html",
+      "sha256": "0c4290311310c1fe252c91ca3d24330ae1987b040c0e2240f0762721045ffb50",
+      "report": "qa-review-scientific-2026-11-30.md",
+      "report_sha256": "eb0ff26b30a7692f69143a1cb7b647d3ffc6c2d62338a1296f2e2f0559e37144",
+      "reviewed_sha256": "e4faa49bdc42f62bf245b19b53fcfc34191cb13501e58f2b2d5088904eb59dbe",
+      "post_review_change": "2026-11-30 packaging for the standalone GitHub Pages repository: MathJax src repointed from the parent collection folder to the bundled ../assets/mathjax-tex-svg.js; CRLF line endings converted to LF; no teaching text changed; 2026-11-30 link pass: coverage.md links -> source-map.html; no other change"
+    },
+    {
+      "path": "chapters/module-15-16.html",
+      "sha256": "fe8fde773cd40de37ec47ef1d0207aad271601c273119bdcc86d0ab1149f0ec1",
+      "report": "qa-review-scientific-2026-11-30.md",
+      "report_sha256": "eb0ff26b30a7692f69143a1cb7b647d3ffc6c2d62338a1296f2e2f0559e37144",
+      "reviewed_sha256": "88aff9e8294d2afbaac5db2d1009c473731dd815316e9a1e499a6d0ae2c209cb",
+      "post_review_change": "2026-11-30 packaging for the standalone GitHub Pages repository: MathJax src repointed from the parent collection folder to the bundled ../assets/mathjax-tex-svg.js; CRLF line endings converted to LF; no teaching text changed; 2026-11-30 link pass: coverage.md links -> source-map.html; no other change"
+    },
+    {
+      "path": "chapters/module-17-20.html",
+      "sha256": "27aa8a83e237035b7062baea2e49379e0f8567ed2875c5b59e302b960dfceab6",
+      "report": "qa-review-scientific-2026-11-30.md",
+      "report_sha256": "eb0ff26b30a7692f69143a1cb7b647d3ffc6c2d62338a1296f2e2f0559e37144",
+      "reviewed_sha256": "e112c67685c7e1b019299e0807d8326d82135f5ae39106431f1ca674b8a76095",
+      "post_review_change": "2026-11-30 packaging for the standalone GitHub Pages repository: MathJax src repointed from the parent collection folder to the bundled ../assets/mathjax-tex-svg.js; CRLF line endings converted to LF; no teaching text changed; 2026-11-30 link pass: Datta LNE course-site copy -> DOI 10.1142/8029; coverage.md links -> source-map.html; no other change"
+    },
+    {
+      "path": "chapters/module-21-23.html",
+      "sha256": "12e82c414b6b5130d212fb75b1c22249493654a5cadcb95f11408f21c976480a",
+      "report": "qa-review-scientific-2026-11-30.md",
+      "report_sha256": "eb0ff26b30a7692f69143a1cb7b647d3ffc6c2d62338a1296f2e2f0559e37144",
+      "reviewed_sha256": "d4e000f6a522124924a2d3cedc52ff6f9f4a64a7f4065079236f83222c18d909",
+      "post_review_change": "2026-11-30 packaging for the standalone GitHub Pages repository: MathJax src repointed from the parent collection folder to the bundled ../assets/mathjax-tex-svg.js; CRLF line endings converted to LF; no teaching text changed; 2026-11-30 link pass: coverage.md links -> source-map.html; no other change"
+    },
+    {
+      "path": "chapters/module-24-27.html",
+      "sha256": "5bd96482f97309cdd587766fe19b1f746afb552e424a3a969ecb4684fe67ebf8",
+      "report": "qa-review-scientific-2026-11-30.md",
+      "report_sha256": "eb0ff26b30a7692f69143a1cb7b647d3ffc6c2d62338a1296f2e2f0559e37144",
+      "reviewed_sha256": "ab5163ffedfc432dd8684f6a9aeadc9d94dee6515bb53f3633a2c32c56c36ba3",
+      "post_review_change": "2026-11-30 packaging for the standalone GitHub Pages repository: MathJax src repointed from the parent collection folder to the bundled ../assets/mathjax-tex-svg.js; CRLF line endings converted to LF; no teaching text changed; 2026-11-30 link pass: coverage.md links -> source-map.html; no other change"
+    },
+    {
+      "path": "chapters/module-28-32.html",
+      "sha256": "afd3e5d54245953d89d03048c197e1fe0bc222c8a7bc10b116df52d633a94a10",
+      "report": "qa-review-scientific-2026-11-30.md",
+      "report_sha256": "eb0ff26b30a7692f69143a1cb7b647d3ffc6c2d62338a1296f2e2f0559e37144",
+      "reviewed_sha256": "55fb7248bf03f98aa2f98d528cdf435900f00535f01ee8998f458a9ec14709a7",
+      "post_review_change": "2026-11-30 packaging for the standalone GitHub Pages repository: MathJax src repointed from the parent collection folder to the bundled ../assets/mathjax-tex-svg.js; CRLF line endings converted to LF; no teaching text changed; 2026-11-30 link pass: coverage.md links -> source-map.html; no other change"
+    },
+    {
+      "path": "chapters/module-33-34.html",
+      "sha256": "1615d47dfd63c9b257a5569691d520c503808436ff5b9539d0bb2a8f966ff546",
+      "report": "qa-review-scientific-2026-11-30.md",
+      "report_sha256": "eb0ff26b30a7692f69143a1cb7b647d3ffc6c2d62338a1296f2e2f0559e37144",
+      "reviewed_sha256": "21a5cc4c0a9c73f782706bb6c83e289a6cce9dd6c21162b521b4a76cf281fc6f",
+      "post_review_change": "2026-11-30 packaging for the standalone GitHub Pages repository: MathJax src repointed from the parent collection folder to the bundled ../assets/mathjax-tex-svg.js; CRLF line endings converted to LF; no teaching text changed; 2026-11-30 link pass: coverage.md links -> source-map.html; no other change"
+    },
+    {
+      "path": "chapters/module-35-37.html",
+      "sha256": "c2424d92f938e731f197d235d47c610f751185717ad366cd929f636b30b0d2bc",
+      "report": "qa-review-scientific-2026-11-30.md",
+      "report_sha256": "eb0ff26b30a7692f69143a1cb7b647d3ffc6c2d62338a1296f2e2f0559e37144",
+      "reviewed_sha256": "ba2160d0fe2958379b5f389bc26e91c3f0ede5a243aed73d0b8a6e15b2bb76ab",
+      "post_review_change": "2026-11-30 packaging for the standalone GitHub Pages repository: MathJax src repointed from the parent collection folder to the bundled ../assets/mathjax-tex-svg.js; CRLF line endings converted to LF; no teaching text changed; 2026-11-30 link pass: coverage.md links -> source-map.html; no other change"
+    },
+    {
+      "path": "chapters/module-38-40.html",
+      "sha256": "095d74070787877bfc26348b5cc4d24ce99eec522be758520b1aac189807667b",
+      "report": "qa-review-scientific-2026-11-30.md",
+      "report_sha256": "eb0ff26b30a7692f69143a1cb7b647d3ffc6c2d62338a1296f2e2f0559e37144",
+      "reviewed_sha256": "bf982de8b540cf16034b3bd5f9a50cd3ffd97a0914365f055260d943d0375bb8",
+      "post_review_change": "2026-11-30 packaging for the standalone GitHub Pages repository: MathJax src repointed from the parent collection folder to the bundled ../assets/mathjax-tex-svg.js; CRLF line endings converted to LF; no teaching text changed; 2026-11-30 link pass: coverage.md links -> source-map.html; no other change"
+    },
+    {
+      "path": "chapters/module-41-43.html",
+      "sha256": "153a33d9b6391e5dc274a2b7798cc0404c74d7cf033aa695f43e97c09d1b95f3",
+      "report": "qa-review-scientific-2026-11-30.md",
+      "report_sha256": "eb0ff26b30a7692f69143a1cb7b647d3ffc6c2d62338a1296f2e2f0559e37144",
+      "reviewed_sha256": "421636cbba9fb339f0759cee666985302841360254c79a342283e45e629e236b",
+      "post_review_change": "2026-11-30 packaging for the standalone GitHub Pages repository: MathJax src repointed from the parent collection folder to the bundled ../assets/mathjax-tex-svg.js; CRLF line endings converted to LF; no teaching text changed; 2026-11-30 link pass: coverage.md links -> source-map.html; no other change"
+    },
+    {
+      "path": "chapters/module-44-49.html",
+      "sha256": "c69a6cffc226b0c26829601d0dc06ed33b1be8cb9b901829f1d22405672bfcaf",
+      "report": "qa-review-scientific-2026-11-30.md",
+      "report_sha256": "eb0ff26b30a7692f69143a1cb7b647d3ffc6c2d62338a1296f2e2f0559e37144",
+      "reviewed_sha256": "fe57ee38d088452bafde1ed0b309399e710aeee14ae3b31d82ea9003f1123467",
+      "post_review_change": "2026-11-30 packaging for the standalone GitHub Pages repository: MathJax src repointed from the parent collection folder to the bundled ../assets/mathjax-tex-svg.js; CRLF line endings converted to LF; no teaching text changed; 2026-11-30 link pass: coverage.md links -> source-map.html; no other change"
+    },
+    {
+      "path": "chapters/module-50-53.html",
+      "sha256": "25578bd483abdfa5494347af4aef84e3d526ab7de841bd313499f271dd44e15d",
+      "report": "qa-review-scientific-2026-11-30.md",
+      "report_sha256": "eb0ff26b30a7692f69143a1cb7b647d3ffc6c2d62338a1296f2e2f0559e37144",
+      "reviewed_sha256": "33f29f9951ec9b416f62ba6b758f31ffcb02f867bb0c596d8271280bdaeb9374",
+      "post_review_change": "2026-11-30 packaging for the standalone GitHub Pages repository: MathJax src repointed from the parent collection folder to the bundled ../assets/mathjax-tex-svg.js; CRLF line endings converted to LF; no teaching text changed"
+    },
+    {
+      "path": "chapters/module-54-56.html",
+      "sha256": "b3b0fe0870445f6902432f9585fecb15af7c4e390a06add9089e8a7be96c9176",
+      "report": "qa-review-scientific-2026-11-30.md",
+      "report_sha256": "eb0ff26b30a7692f69143a1cb7b647d3ffc6c2d62338a1296f2e2f0559e37144",
+      "reviewed_sha256": "de0b88f4b47759064c6764b436d31f8c3c28a35caa2898ea6e6aee558378c7c3",
+      "post_review_change": "2026-11-30 packaging for the standalone GitHub Pages repository: MathJax src repointed from the parent collection folder to the bundled ../assets/mathjax-tex-svg.js; CRLF line endings converted to LF; no teaching text changed; 2026-11-30 link pass: Thompson 2002 third-party copy -> DOI 10.1109/IEDM.2002.1175779; no other change"
+    },
+    {
+      "path": "chapters/module-57-58.html",
+      "sha256": "afdca95d2ac0bda249dc94e6668d89875c3c25b5f74e7b57ce38990dac3312c7",
+      "report": "qa-review-scientific-2026-11-30.md",
+      "report_sha256": "eb0ff26b30a7692f69143a1cb7b647d3ffc6c2d62338a1296f2e2f0559e37144",
+      "reviewed_sha256": "3be64078a938c01820131a68729cf33578ba85939fe3f121c89ad000ed71057d",
+      "post_review_change": "2026-11-30 packaging for the standalone GitHub Pages repository: MathJax src repointed from the parent collection folder to the bundled ../assets/mathjax-tex-svg.js; CRLF line endings converted to LF; no teaching text changed"
+    },
+    {
+      "path": "chapters/module-58-60.html",
+      "sha256": "337cfe0781d75d39387f8ca1a2a654bee4e545b0d136fc8ab6a8d1a08c608116",
+      "report": "qa-review-scientific-2026-11-30.md",
+      "report_sha256": "eb0ff26b30a7692f69143a1cb7b647d3ffc6c2d62338a1296f2e2f0559e37144",
+      "reviewed_sha256": "1225749a1c668c4545019f7b31c75389cbbda935ec7fbd9857f7bb2f32541b88",
+      "post_review_change": "2026-11-30 packaging for the standalone GitHub Pages repository: MathJax src repointed from the parent collection folder to the bundled ../assets/mathjax-tex-svg.js; CRLF line endings converted to LF; no teaching text changed; 2026-11-30 link pass: QA.md link -> GitHub view of QA.md; no other change"
+    },
+    {
+      "path": "chapters/lecture-01.md",
+      "sha256": "0fa780e657b175f3f119594821ae4f01ec873e60213bcc631416a94ceb0b8e19",
+      "report": "qa-review-scientific-2026-11-30.md",
+      "report_sha256": "eb0ff26b30a7692f69143a1cb7b647d3ffc6c2d62338a1296f2e2f0559e37144",
+      "reviewed_sha256": "2ece3f8bf2d3f0febc8ad79474c0744abd5df110dfb647cf5526a3e0d89f6b19",
+      "post_review_change": "2026-11-30 packaging: regenerated by scripts/export_markdown_mirrors.py --write after the footer link to the private local transcript was removed; LF line endings; no teaching text changed; 2026-11-30 link pass: Datta LNE course-site copy -> DOI 10.1142/8029; Moore 1965 course-reading copy -> DOI of the 1998 Proc. IEEE reprint, with a reprint note; coverage.md links -> source-map.html; no other change"
+    },
+    {
+      "path": "chapters/lecture-02.md",
+      "sha256": "1d9ae7c00ba720282f67b44d50513c2b6503aa4dbbf01fdf1f4dfb40e52278e4",
+      "report": "qa-review-scientific-2026-11-30.md",
+      "report_sha256": "eb0ff26b30a7692f69143a1cb7b647d3ffc6c2d62338a1296f2e2f0559e37144",
+      "reviewed_sha256": "324bf52cf77d4b5ff9fde1bd28f908d73242ad672abfac4e774c807ffe8757ad",
+      "post_review_change": "2026-11-30 packaging: regenerated by scripts/export_markdown_mirrors.py --write after the footer link to the private local transcript was removed; LF line endings; no teaching text changed; 2026-11-30 link pass: Datta LNE course-site copy -> DOI 10.1142/8029; coverage.md links -> source-map.html; no other change"
+    },
+    {
+      "path": "chapters/lecture-03.md",
+      "sha256": "090a8d7a72958fec25dcde02fac7e2dc748f81b648dbab8fa91898911bad1591",
+      "report": "qa-review-scientific-2026-11-30.md",
+      "report_sha256": "eb0ff26b30a7692f69143a1cb7b647d3ffc6c2d62338a1296f2e2f0559e37144",
+      "reviewed_sha256": "a0aab91d365272a5404190d3342e854166ac68cbccc2556a6f09dc04b7ed7e94",
+      "post_review_change": "2026-11-30 packaging: regenerated by scripts/export_markdown_mirrors.py --write after the footer link to the private local transcript was removed; LF line endings; no teaching text changed"
+    },
+    {
+      "path": "chapters/module-04-07.md",
+      "sha256": "c1f987b2e0f1bd5198596df6d0d4574429ce828316691b8a59a000e3de3ff2e6",
+      "report": "qa-review-scientific-2026-11-30.md",
+      "report_sha256": "eb0ff26b30a7692f69143a1cb7b647d3ffc6c2d62338a1296f2e2f0559e37144",
+      "reviewed_sha256": "e6ce9e7240b2b0065d555afa9f103ff8f000af9b537c93081a31bad49c01d508",
+      "post_review_change": "2026-11-30 packaging: CRLF line endings converted to LF (scripts/export_markdown_mirrors.py reports MATCH); no text changed; 2026-11-30 link pass: Kronig-Penney 1931 third-party copy -> DOI 10.1098/rspa.1931.0019; coverage.md links -> source-map.html; no other change"
+    },
+    {
+      "path": "chapters/module-08-14.md",
+      "sha256": "271aa222faa73e8aa9f810b3e8b1b398300d96fa09517a30f7d11f861914c35f",
+      "report": "qa-review-scientific-2026-11-30.md",
+      "report_sha256": "eb0ff26b30a7692f69143a1cb7b647d3ffc6c2d62338a1296f2e2f0559e37144",
+      "reviewed_sha256": "e3a4faf99ef23ee90cea961aef663c3a7e1f215a132eaa2a580eeb79c1a0b31c",
+      "post_review_change": "2026-11-30 packaging: CRLF line endings converted to LF (scripts/export_markdown_mirrors.py reports MATCH); no text changed; 2026-11-30 link pass: coverage.md links -> source-map.html; no other change"
+    },
+    {
+      "path": "chapters/module-15-16.md",
+      "sha256": "61676eff44d0ee7bfd76e64feb1546fd6954e275362aa97f977f0792743055ed",
+      "report": "qa-review-scientific-2026-11-30.md",
+      "report_sha256": "eb0ff26b30a7692f69143a1cb7b647d3ffc6c2d62338a1296f2e2f0559e37144",
+      "reviewed_sha256": "0bda315a04bb4bf1523dedd211a3d47e452b12be78837b307d6e89edb9a99dd9",
+      "post_review_change": "2026-11-30 packaging: CRLF line endings converted to LF (scripts/export_markdown_mirrors.py reports MATCH); no text changed; 2026-11-30 link pass: coverage.md links -> source-map.html; no other change"
+    },
+    {
+      "path": "chapters/module-17-20.md",
+      "sha256": "175cabbaa76bd18a5ea98f9aeb62feabf7d3e38571f9e544a41b0a1c4c749b41",
+      "report": "qa-review-scientific-2026-11-30.md",
+      "report_sha256": "eb0ff26b30a7692f69143a1cb7b647d3ffc6c2d62338a1296f2e2f0559e37144",
+      "reviewed_sha256": "04d1e76a2fb507ea765c467c3f6e392978449359a253ef49e8a6ff9b01dc8717",
+      "post_review_change": "2026-11-30 packaging: CRLF line endings converted to LF (scripts/export_markdown_mirrors.py reports MATCH); no text changed; 2026-11-30 link pass: Datta LNE course-site copy -> DOI 10.1142/8029; coverage.md links -> source-map.html; no other change"
+    },
+    {
+      "path": "chapters/module-21-23.md",
+      "sha256": "4267da17b3322c469bbf12d2eb66499dbca250a40a8d6a5e1b52143a255cfb77",
+      "report": "qa-review-scientific-2026-11-30.md",
+      "report_sha256": "eb0ff26b30a7692f69143a1cb7b647d3ffc6c2d62338a1296f2e2f0559e37144",
+      "reviewed_sha256": "2998c4e8fdcc6f620fc27ec006cbe323ed9f75a8d545ae496d6dca373e7bfc21",
+      "post_review_change": "2026-11-30 packaging: CRLF line endings converted to LF (scripts/export_markdown_mirrors.py reports MATCH); no text changed; 2026-11-30 link pass: coverage.md links -> source-map.html; no other change"
+    },
+    {
+      "path": "chapters/module-24-27.md",
+      "sha256": "f503a02080b5fd8abcce16a1c60feee9073370dd88a92bb926919940ce3be9e9",
+      "report": "qa-review-scientific-2026-11-30.md",
+      "report_sha256": "eb0ff26b30a7692f69143a1cb7b647d3ffc6c2d62338a1296f2e2f0559e37144",
+      "reviewed_sha256": "84cf46aea79ebe4239506f93c8bc14afa1fbc6bfc9faba3542cceb40244700d5",
+      "post_review_change": "2026-11-30 packaging: CRLF line endings converted to LF (scripts/export_markdown_mirrors.py reports MATCH); no text changed; 2026-11-30 link pass: coverage.md links -> source-map.html; no other change"
+    },
+    {
+      "path": "chapters/module-28-32.md",
+      "sha256": "578d918e5f0967cc833641972bf9835e4e45a88e95608f73a96514e3ecfe80bc",
+      "report": "qa-review-scientific-2026-11-30.md",
+      "report_sha256": "eb0ff26b30a7692f69143a1cb7b647d3ffc6c2d62338a1296f2e2f0559e37144",
+      "reviewed_sha256": "dc72778a44353bbad9a8ad3c5121a9abb65784a81f5c686effe639eaefd89d49",
+      "post_review_change": "2026-11-30 packaging: CRLF line endings converted to LF (scripts/export_markdown_mirrors.py reports MATCH); no text changed; 2026-11-30 link pass: coverage.md links -> source-map.html; no other change"
+    },
+    {
+      "path": "chapters/module-33-34.md",
+      "sha256": "b982d6545238105ffd1ceacf9be7210ec7bd8bdfdb97b4a90ddb1e1e36a8ee97",
+      "report": "qa-review-scientific-2026-11-30.md",
+      "report_sha256": "eb0ff26b30a7692f69143a1cb7b647d3ffc6c2d62338a1296f2e2f0559e37144",
+      "reviewed_sha256": "e71d21aaf8a56cc5c413288544a49dbf46461aa0597c1b8881c9b55e2f44af85",
+      "post_review_change": "2026-11-30 packaging: CRLF line endings converted to LF (scripts/export_markdown_mirrors.py reports MATCH); no text changed; 2026-11-30 link pass: coverage.md links -> source-map.html; no other change"
+    },
+    {
+      "path": "chapters/module-35-37.md",
+      "sha256": "201a967cba0cf8f7a24cf1ef2ee32498f5b9cb051bcad754e835d9c01e976fa6",
+      "report": "qa-review-scientific-2026-11-30.md",
+      "report_sha256": "eb0ff26b30a7692f69143a1cb7b647d3ffc6c2d62338a1296f2e2f0559e37144",
+      "reviewed_sha256": "a5a5fee37417422f9094deaa9d3f86f914acb5375f0481b8a896e232aa32ab10",
+      "post_review_change": "2026-11-30 packaging: CRLF line endings converted to LF (scripts/export_markdown_mirrors.py reports MATCH); no text changed; 2026-11-30 link pass: coverage.md links -> source-map.html; no other change"
+    },
+    {
+      "path": "chapters/module-38-40.md",
+      "sha256": "84cbc7fd77ac3be81f75a8e8133146577e2aa0b3d3b95e90e6f1658799b2b842",
+      "report": "qa-review-scientific-2026-11-30.md",
+      "report_sha256": "eb0ff26b30a7692f69143a1cb7b647d3ffc6c2d62338a1296f2e2f0559e37144",
+      "reviewed_sha256": "e00c0d452cb25adcbfcc7ed367fbd15e75ae9a10e8bf6686d17873bf3a4eb7e6",
+      "post_review_change": "2026-11-30 packaging: CRLF line endings converted to LF (scripts/export_markdown_mirrors.py reports MATCH); no text changed; 2026-11-30 link pass: coverage.md links -> source-map.html; no other change"
+    },
+    {
+      "path": "chapters/module-41-43.md",
+      "sha256": "4f9da4ca955573483cbcb5f66dc678ed8bce9b28467a6d862f10931dcfad0e13",
+      "report": "qa-review-scientific-2026-11-30.md",
+      "report_sha256": "eb0ff26b30a7692f69143a1cb7b647d3ffc6c2d62338a1296f2e2f0559e37144",
+      "reviewed_sha256": "b344ce300a8bccb85b83e9b8e842044e0dd15f6f0ce259febf69e164acb582da",
+      "post_review_change": "2026-11-30 packaging: CRLF line endings converted to LF (scripts/export_markdown_mirrors.py reports MATCH); no text changed; 2026-11-30 link pass: coverage.md links -> source-map.html; no other change"
+    },
+    {
+      "path": "chapters/module-44-49.md",
+      "sha256": "37680f3b52558408e73eb30fa8b7ff5c8608ab69895f36d740cd43886e6b22be",
+      "report": "qa-review-scientific-2026-11-30.md",
+      "report_sha256": "eb0ff26b30a7692f69143a1cb7b647d3ffc6c2d62338a1296f2e2f0559e37144",
+      "reviewed_sha256": "d8c07c54ad5892a43af5ba8434ff1c4a2d1fd5a2d0150b1713a660d082413373",
+      "post_review_change": "2026-11-30 packaging: CRLF line endings converted to LF (scripts/export_markdown_mirrors.py reports MATCH); no text changed; 2026-11-30 link pass: coverage.md links -> source-map.html; no other change"
+    },
+    {
+      "path": "chapters/module-50-53.md",
+      "sha256": "c5f3acb0d7bc9f740a60c0791af8c9f3d7c5862e161375f2f7040d146ddeaa6d",
+      "report": "qa-review-scientific-2026-11-30.md",
+      "report_sha256": "eb0ff26b30a7692f69143a1cb7b647d3ffc6c2d62338a1296f2e2f0559e37144",
+      "reviewed_sha256": "fb50fd28d2577119485c5efa07ccd0403129f48ab9708e52a1b060a224c78961",
+      "post_review_change": "2026-11-30 packaging: CRLF line endings converted to LF (scripts/export_markdown_mirrors.py reports MATCH); no text changed"
+    },
+    {
+      "path": "chapters/module-54-56.md",
+      "sha256": "3aa41903079c78debc39ee21a65f7c82a885f6321b24b4655bc2332256d2aeb8",
+      "report": "qa-review-scientific-2026-11-30.md",
+      "report_sha256": "eb0ff26b30a7692f69143a1cb7b647d3ffc6c2d62338a1296f2e2f0559e37144",
+      "reviewed_sha256": "7fd11c4f266176c7ffdf9c3e4206a766e889928be7e69cd3c0683149f600193e",
+      "post_review_change": "2026-11-30 packaging: CRLF line endings converted to LF (scripts/export_markdown_mirrors.py reports MATCH); no text changed; 2026-11-30 link pass: Thompson 2002 third-party copy -> DOI 10.1109/IEDM.2002.1175779; no other change"
+    },
+    {
+      "path": "chapters/module-57-58.md",
+      "sha256": "1bb33ac2f6d6d3944510a5838207f2b15befc930fdb7364ebc135bb1723a0ac4",
+      "report": "qa-review-scientific-2026-11-30.md",
+      "report_sha256": "eb0ff26b30a7692f69143a1cb7b647d3ffc6c2d62338a1296f2e2f0559e37144",
+      "reviewed_sha256": "eeb1c6e139da391da4c7e8d1d19f6e12d9135d0e245e715e72b5f3055f42d615",
+      "post_review_change": "2026-11-30 packaging: CRLF line endings converted to LF (scripts/export_markdown_mirrors.py reports MATCH); no text changed"
+    },
+    {
+      "path": "chapters/module-58-60.md",
+      "sha256": "beedd848d253e910c36590e06ff405078c7e76f674ef72160c3daac7bbedd813",
+      "report": "qa-review-scientific-2026-11-30.md",
+      "report_sha256": "eb0ff26b30a7692f69143a1cb7b647d3ffc6c2d62338a1296f2e2f0559e37144",
+      "reviewed_sha256": "92cf77958544aea8797712e4d3c7f712c8aa8b202d92b2b1255319d0296ba1c0",
+      "post_review_change": "2026-11-30 packaging: CRLF line endings converted to LF (scripts/export_markdown_mirrors.py reports MATCH); no text changed; 2026-11-30 link pass: QA.md link -> GitHub view of QA.md; no other change"
+    },
+    {
+      "path": "scripts/confinement_lab.py",
+      "sha256": "9a15edf4dff57d7b08e1650de388f3de28276c094c620673be42648b5936e514",
+      "report": "qa-review-scientific-2026-11-30.md",
+      "report_sha256": "eb0ff26b30a7692f69143a1cb7b647d3ffc6c2d62338a1296f2e2f0559e37144"
+    },
+    {
+      "path": "scripts/confinement_strain_lab.py",
+      "sha256": "10012f06ba27bdbfad1fb9ea5d14752262cf1a5800d7459c41e43593dd3e707d",
+      "report": "qa-review-scientific-2026-11-30.md",
+      "report_sha256": "eb0ff26b30a7692f69143a1cb7b647d3ffc6c2d62338a1296f2e2f0559e37144"
+    },
+    {
+      "path": "scripts/diffusion_lab.py",
+      "sha256": "0c1152e776fcbc9cce428cb7f34b4d56baa0e811abba83de1d655ef37bbc9870",
+      "report": "qa-review-scientific-2026-11-30.md",
+      "report_sha256": "eb0ff26b30a7692f69143a1cb7b647d3ffc6c2d62338a1296f2e2f0559e37144"
+    },
+    {
+      "path": "scripts/dos_lab.py",
+      "sha256": "9133877f77ad4dcb21cf27b03b44e803489f67584d8686b97ad7a05b0108e1de",
+      "report": "qa-review-scientific-2026-11-30.md",
+      "report_sha256": "eb0ff26b30a7692f69143a1cb7b647d3ffc6c2d62338a1296f2e2f0559e37144"
+    },
+    {
+      "path": "scripts/dot_dft_lab.py",
+      "sha256": "aca637b83e3389d777fa09bdd9f09ca36b7946a4d3aa5d14f35747aa45afa50f",
+      "report": "qa-review-scientific-2026-11-30.md",
+      "report_sha256": "eb0ff26b30a7692f69143a1cb7b647d3ffc6c2d62338a1296f2e2f0559e37144"
+    },
+    {
+      "path": "scripts/fermi_lab.py",
+      "sha256": "b0e22dd5008486c359557ffbb3f2074dedaf811f40f520f13901826ac71aeb51",
+      "report": "qa-review-scientific-2026-11-30.md",
+      "report_sha256": "eb0ff26b30a7692f69143a1cb7b647d3ffc6c2d62338a1296f2e2f0559e37144"
+    },
+    {
+      "path": "scripts/fermi_transport_lab.py",
+      "sha256": "b33197f3bfa497809ee0099a0854603044d1993a04272baa07ce2f9526e4c100",
+      "report": "qa-review-scientific-2026-11-30.md",
+      "report_sha256": "eb0ff26b30a7692f69143a1cb7b647d3ffc6c2d62338a1296f2e2f0559e37144"
+    },
+    {
+      "path": "scripts/gradual_channel_lab.py",
+      "sha256": "2bb6cc2256acd74b4e6d172bbcea3287b298d4ccccb18fdfab685d2e9b4d6d5f",
+      "report": "qa-review-scientific-2026-11-30.md",
+      "report_sha256": "eb0ff26b30a7692f69143a1cb7b647d3ffc6c2d62338a1296f2e2f0559e37144"
+    },
+    {
+      "path": "scripts/injection_lab.py",
+      "sha256": "ff79a7f28f743f05406e04f22c2f51953e5cdc99adf4ae0e424aff7966f9671b",
+      "report": "qa-review-scientific-2026-11-30.md",
+      "report_sha256": "eb0ff26b30a7692f69143a1cb7b647d3ffc6c2d62338a1296f2e2f0559e37144"
+    },
+    {
+      "path": "scripts/modes_lab.py",
+      "sha256": "6dcf81d425f28cce3dc4a23f087d9f43d56a5006307967a90337232498f5db25",
+      "report": "qa-review-scientific-2026-11-30.md",
+      "report_sha256": "eb0ff26b30a7692f69143a1cb7b647d3ffc6c2d62338a1296f2e2f0559e37144"
+    },
+    {
+      "path": "scripts/mos_electrostatics_lab.py",
+      "sha256": "325fe5d5b26e3a5e8c6f3d9edaf0b0d5a98033506c822fa55715c28fedd876d0",
+      "report": "qa-review-scientific-2026-11-30.md",
+      "report_sha256": "eb0ff26b30a7692f69143a1cb7b647d3ffc6c2d62338a1296f2e2f0559e37144"
+    },
+    {
+      "path": "scripts/mosfet_lab.py",
+      "sha256": "5335b6d149e8013868a7672229c0796c74e7dd1d474019782c632cec7f53fd80",
+      "report": "qa-review-scientific-2026-11-30.md",
+      "report_sha256": "eb0ff26b30a7692f69143a1cb7b647d3ffc6c2d62338a1296f2e2f0559e37144",
+      "reviewed_sha256": "1aa02a9c5204d6c8a4da95bdf928728186b668ad5a6bcc8ddddcc2e6728db491",
+      "post_review_change": "2026-11-30 packaging: CRLF line endings converted to LF; no code changed"
+    },
+    {
+      "path": "scripts/scaling_lab.py",
+      "sha256": "ca9452b04ff91eebd1e7927a4ea9034c8fb6aab1196178e1c378c6eb453e7463",
+      "report": "qa-review-scientific-2026-11-30.md",
+      "report_sha256": "eb0ff26b30a7692f69143a1cb7b647d3ffc6c2d62338a1296f2e2f0559e37144"
+    },
+    {
+      "path": "scripts/subband_heat_lab.py",
+      "sha256": "dd28e6bcfe5d04ef1ce19d635453c12d675174f45468c8ab7eb0c39093162954",
+      "report": "qa-review-scientific-2026-11-30.md",
+      "report_sha256": "eb0ff26b30a7692f69143a1cb7b647d3ffc6c2d62338a1296f2e2f0559e37144"
+    },
+    {
+      "path": "scripts/thermoelectric_lab.py",
+      "sha256": "a6a991841caeb552ffaafa242cf3552c020355af9355ad0577ae4a6b77bb6063",
+      "report": "qa-review-scientific-2026-11-30.md",
+      "report_sha256": "eb0ff26b30a7692f69143a1cb7b647d3ffc6c2d62338a1296f2e2f0559e37144"
+    },
+    {
+      "path": "scripts/transport_lab.py",
+      "sha256": "67869ab9968028b3bd62344b0a0837deaa09b203edf7e12b1912ca442039d7ee",
+      "report": "qa-review-scientific-2026-11-30.md",
+      "report_sha256": "eb0ff26b30a7692f69143a1cb7b647d3ffc6c2d62338a1296f2e2f0559e37144"
+    },
+    {
+      "path": "scripts/exercise_checks.py",
+      "sha256": "daafd205e32c7cbf69d2638b016e495f5670f4c2d926628a11647461e682c90e",
+      "report": "qa-review-scientific-2026-11-30.md",
+      "report_sha256": "eb0ff26b30a7692f69143a1cb7b647d3ffc6c2d62338a1296f2e2f0559e37144"
+    },
+    {
+      "path": "scripts/check_models.py",
+      "sha256": "69c15490516c85ce7c8d86b4fbd030c35f3ec36dcf079f83730525fb9bc2e1ac",
+      "report": "qa-review-scientific-2026-11-30.md",
+      "report_sha256": "eb0ff26b30a7692f69143a1cb7b647d3ffc6c2d62338a1296f2e2f0559e37144",
+      "reviewed_sha256": "a813971cbdfbff2196d856e31a91936889ed9dcd64ee6a7305c859723289febe",
+      "post_review_change": "2026-11-30 packaging: CRLF line endings converted to LF; no code changed"
+    },
+    {
+      "path": "qa-review-scientific-2026-11-30-validate.json",
+      "sha256": "f02797e51c21e2cb4c2a5cc54649d730f3aa32a996a9a91eb5376cdf804221c2",
+      "report": "qa-review-scientific-2026-11-30.md",
+      "report_sha256": "eb0ff26b30a7692f69143a1cb7b647d3ffc6c2d62338a1296f2e2f0559e37144",
+      "reviewed_sha256": "34fd4a4869306e3afe09013dd1dcf7fb9d0d5ff9199d9100358eca09b701f14b",
+      "post_review_change": "2026-11-30 packaging: absolute local course-folder prefix stripped from checker output strings so paths are repo-relative; CRLF converted to LF; no result changed"
+    }
+  ]
+}

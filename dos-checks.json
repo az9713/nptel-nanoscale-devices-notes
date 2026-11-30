@@ -1,0 +1,31 @@
+{
+  "mass_fraction": 0.2,
+  "box_length_nm": 100.0,
+  "window_eV": 0.1,
+  "spin_degeneracy": 2,
+  "exact_vs_continuum": [
+    {
+      "dimension": 1,
+      "exact_finite_box_states": 46,
+      "continuum_states": 46.12471041413902,
+      "relative_error": 0.0027037657910322643
+    },
+    {
+      "dimension": 2,
+      "exact_finite_box_states": 842,
+      "continuum_states": 835.4629415907391,
+      "relative_error": 0.007824474412730043
+    },
+    {
+      "dimension": 3,
+      "exact_finite_box_states": 12806,
+      "continuum_states": 12845.162080872526,
+      "relative_error": 0.0030487805935
+    }
+  ],
+  "sheet_dos_per_eV_nm2": 0.8354629415907388,
+  "sheet_density_mu_minus_edge_50meV_per_cm2": 4177314707953.6943,
+  "cosine_band_bottom_mass_in_me": 1.523992844387434,
+  "cosine_band_inflection_velocity_ms": 151926.74478786264,
+  "independent_checks_passed": true
+}

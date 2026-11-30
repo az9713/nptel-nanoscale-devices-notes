@@ -1,0 +1,14 @@
+{
+  "scope": "Videos downloaded for nanoscale_devices course task",
+  "videos_downloaded": 0,
+  "videos_deleted": 0,
+  "deleted_files": [],
+  "retained": "Official VTT, normalized transcripts, metadata, source records, figures and lecture notes",
+  "status": "No task-downloaded videos exist to delete.",
+  "completion_inventory": {
+    "course_lectures": 60,
+    "task_video_files": [],
+    "deletion_required": false,
+    "explanation": "No task videos were downloaded. Zero video files exist in this course folder; captions and computed figures remain."
+  }
+}

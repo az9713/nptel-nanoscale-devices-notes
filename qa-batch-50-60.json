@@ -1,0 +1,395 @@
+{
+  "scope": "Authored modules covering L50\u201360; caption self-review only",
+  "static": [
+    {
+      "file": "module-50-53.html",
+      "check": "checktex.py",
+      "exit_code": 0,
+      "output": "[checktex] chapters\\module-50-53.html: 85 math segment(s), 0 issue(s)\n"
+    },
+    {
+      "file": "module-50-53.html",
+      "check": "checklt.py",
+      "exit_code": 0,
+      "output": "[checklt] chapters\\module-50-53.html: 0 math segment(s) with raw < or >\n"
+    },
+    {
+      "file": "module-50-53.html",
+      "check": "check_links.py",
+      "exit_code": 0,
+      "output": "[check_links] chapters\\module-50-53.html: 0 internal link(s), 0 broken; 0 unlinked section ref(s)\n"
+    },
+    {
+      "file": "module-50-53.html",
+      "check": "check_svg.py",
+      "exit_code": 0,
+      "output": "[check_svg] chapters\\module-50-53.html: 0 hard issue(s), 0 advisory\n"
+    },
+    {
+      "file": "module-50-53.html",
+      "check": "check_prose.py",
+      "exit_code": 0,
+      "output": "[check_prose] chapters\\module-50-53.html: 0 advisory prose flag(s)\n  (advisory \u2014 verify each; then read every paragraph aloud, generator-script prose included)\n"
+    },
+    {
+      "file": "module-50-53.html",
+      "check": "check_proofs.py",
+      "exit_code": 0,
+      "output": "[check_proofs] chapters\\module-50-53.html: 0 asserted proposition(s) (no adjacent .proof)\n  every proposition/theorem/lemma is proved. (Still eyeball boxed .keyresult siblings \u2014 an unproved sibling law is a judgement call this can't see.)\n"
+    },
+    {
+      "file": "module-50-53.html",
+      "check": "check_code.py",
+      "exit_code": 0,
+      "output": "[check_code] chapters\\module-50-53.html: 0 Python code block(s) checked (pycodestyle); 0 issue(s).\n"
+    },
+    {
+      "file": "module-54-56.html",
+      "check": "checktex.py",
+      "exit_code": 0,
+      "output": "[checktex] chapters\\module-54-56.html: 56 math segment(s), 0 issue(s)\n"
+    },
+    {
+      "file": "module-54-56.html",
+      "check": "checklt.py",
+      "exit_code": 0,
+      "output": "[checklt] chapters\\module-54-56.html: 0 math segment(s) with raw < or >\n"
+    },
+    {
+      "file": "module-54-56.html",
+      "check": "check_links.py",
+      "exit_code": 0,
+      "output": "[check_links] chapters\\module-54-56.html: 0 internal link(s), 0 broken; 0 unlinked section ref(s)\n"
+    },
+    {
+      "file": "module-54-56.html",
+      "check": "check_svg.py",
+      "exit_code": 0,
+      "output": "[check_svg] chapters\\module-54-56.html: 0 hard issue(s), 0 advisory\n"
+    },
+    {
+      "file": "module-54-56.html",
+      "check": "check_prose.py",
+      "exit_code": 0,
+      "output": "[check_prose] chapters\\module-54-56.html: 0 advisory prose flag(s)\n  (advisory \u2014 verify each; then read every paragraph aloud, generator-script prose included)\n"
+    },
+    {
+      "file": "module-54-56.html",
+      "check": "check_proofs.py",
+      "exit_code": 0,
+      "output": "[check_proofs] chapters\\module-54-56.html: 0 asserted proposition(s) (no adjacent .proof)\n  every proposition/theorem/lemma is proved. (Still eyeball boxed .keyresult siblings \u2014 an unproved sibling law is a judgement call this can't see.)\n"
+    },
+    {
+      "file": "module-54-56.html",
+      "check": "check_code.py",
+      "exit_code": 0,
+      "output": "[check_code] chapters\\module-54-56.html: 0 Python code block(s) checked (pycodestyle); 0 issue(s).\n"
+    },
+    {
+      "file": "module-58-60.html",
+      "check": "checktex.py",
+      "exit_code": 0,
+      "output": "[checktex] chapters\\module-58-60.html: 100 math segment(s), 0 issue(s)\n"
+    },
+    {
+      "file": "module-58-60.html",
+      "check": "checklt.py",
+      "exit_code": 0,
+      "output": "[checklt] chapters\\module-58-60.html: 0 math segment(s) with raw < or >\n"
+    },
+    {
+      "file": "module-58-60.html",
+      "check": "check_links.py",
+      "exit_code": 0,
+      "output": "[check_links] chapters\\module-58-60.html: 0 internal link(s), 0 broken; 0 unlinked section ref(s)\n"
+    },
+    {
+      "file": "module-58-60.html",
+      "check": "check_svg.py",
+      "exit_code": 0,
+      "output": "[check_svg] chapters\\module-58-60.html: 0 hard issue(s), 0 advisory\n"
+    },
+    {
+      "file": "module-58-60.html",
+      "check": "check_prose.py",
+      "exit_code": 0,
+      "output": "[check_prose] chapters\\module-58-60.html: 0 advisory prose flag(s)\n  (advisory \u2014 verify each; then read every paragraph aloud, generator-script prose included)\n"
+    },
+    {
+      "file": "module-58-60.html",
+      "check": "check_proofs.py",
+      "exit_code": 0,
+      "output": "[check_proofs] chapters\\module-58-60.html: 0 asserted proposition(s) (no adjacent .proof)\n  every proposition/theorem/lemma is proved. (Still eyeball boxed .keyresult siblings \u2014 an unproved sibling law is a judgement call this can't see.)\n"
+    },
+    {
+      "file": "module-58-60.html",
+      "check": "check_code.py",
+      "exit_code": 0,
+      "output": "[check_code] chapters\\module-58-60.html: 0 Python code block(s) checked (pycodestyle); 0 issue(s).\n"
+    },
+    {
+      "file": "module-57-58.html",
+      "check": "checktex.py",
+      "exit_code": 0,
+      "output": "[checktex] chapters\\module-57-58.html: 107 math segment(s), 0 issue(s)\n"
+    },
+    {
+      "file": "module-57-58.html",
+      "check": "checklt.py",
+      "exit_code": 0,
+      "output": "[checklt] chapters\\module-57-58.html: 0 math segment(s) with raw < or >\n"
+    },
+    {
+      "file": "module-57-58.html",
+      "check": "check_links.py",
+      "exit_code": 0,
+      "output": "[check_links] chapters\\module-57-58.html: 0 internal link(s), 0 broken; 0 unlinked section ref(s)\n"
+    },
+    {
+      "file": "module-57-58.html",
+      "check": "check_svg.py",
+      "exit_code": 0,
+      "output": "[check_svg] chapters\\module-57-58.html: 0 hard issue(s), 0 advisory\n"
+    },
+    {
+      "file": "module-57-58.html",
+      "check": "check_prose.py",
+      "exit_code": 0,
+      "output": "[check_prose] chapters\\module-57-58.html: 0 advisory prose flag(s)\n  (advisory \u2014 verify each; then read every paragraph aloud, generator-script prose included)\n"
+    },
+    {
+      "file": "module-57-58.html",
+      "check": "check_proofs.py",
+      "exit_code": 0,
+      "output": "[check_proofs] chapters\\module-57-58.html: 0 asserted proposition(s) (no adjacent .proof)\n  every proposition/theorem/lemma is proved. (Still eyeball boxed .keyresult siblings \u2014 an unproved sibling law is a judgement call this can't see.)\n"
+    },
+    {
+      "file": "module-57-58.html",
+      "check": "check_code.py",
+      "exit_code": 0,
+      "output": "[check_code] chapters\\module-57-58.html: 0 Python code block(s) checked (pycodestyle); 0 issue(s).\n"
+    }
+  ],
+  "local_links": [],
+  "browser": [
+    {
+      "rendered": 85,
+      "mathErrors": 0,
+      "unhiddenInlineScrollers": 0,
+      "wideInline": 4,
+      "wideDisplay": 0,
+      "blockedOverflow": 0,
+      "pageOverflow": false,
+      "file": "module-50-53.html",
+      "width": 1440,
+      "page_errors": [],
+      "blocked_remote_requests": [],
+      "broken_images": 0
+    },
+    {
+      "rendered": 85,
+      "mathErrors": 0,
+      "unhiddenInlineScrollers": 0,
+      "wideInline": 5,
+      "wideDisplay": 0,
+      "blockedOverflow": 0,
+      "pageOverflow": false,
+      "file": "module-50-53.html",
+      "width": 390,
+      "page_errors": [],
+      "blocked_remote_requests": [],
+      "broken_images": 0
+    },
+    {
+      "rendered": 56,
+      "mathErrors": 0,
+      "unhiddenInlineScrollers": 0,
+      "wideInline": 6,
+      "wideDisplay": 0,
+      "blockedOverflow": 0,
+      "pageOverflow": false,
+      "file": "module-54-56.html",
+      "width": 1440,
+      "page_errors": [],
+      "blocked_remote_requests": [],
+      "broken_images": 0
+    },
+    {
+      "rendered": 56,
+      "mathErrors": 0,
+      "unhiddenInlineScrollers": 0,
+      "wideInline": 6,
+      "wideDisplay": 0,
+      "blockedOverflow": 0,
+      "pageOverflow": false,
+      "file": "module-54-56.html",
+      "width": 390,
+      "page_errors": [],
+      "blocked_remote_requests": [],
+      "broken_images": 0
+    },
+    {
+      "rendered": 100,
+      "mathErrors": 0,
+      "unhiddenInlineScrollers": 0,
+      "wideInline": 7,
+      "wideDisplay": 0,
+      "blockedOverflow": 0,
+      "pageOverflow": false,
+      "file": "module-58-60.html",
+      "width": 1440,
+      "page_errors": [],
+      "blocked_remote_requests": [],
+      "broken_images": 0
+    },
+    {
+      "rendered": 100,
+      "mathErrors": 0,
+      "unhiddenInlineScrollers": 0,
+      "wideInline": 8,
+      "wideDisplay": 0,
+      "blockedOverflow": 0,
+      "pageOverflow": false,
+      "file": "module-58-60.html",
+      "width": 390,
+      "page_errors": [],
+      "blocked_remote_requests": [],
+      "broken_images": 0
+    },
+    {
+      "rendered": 107,
+      "mathErrors": 0,
+      "unhiddenInlineScrollers": 0,
+      "wideInline": 5,
+      "wideDisplay": 0,
+      "blockedOverflow": 0,
+      "pageOverflow": false,
+      "file": "module-57-58.html",
+      "width": 1440,
+      "page_errors": [],
+      "blocked_remote_requests": [],
+      "broken_images": 0
+    },
+    {
+      "rendered": 107,
+      "mathErrors": 0,
+      "unhiddenInlineScrollers": 0,
+      "wideInline": 4,
+      "wideDisplay": 0,
+      "blockedOverflow": 0,
+      "pageOverflow": false,
+      "file": "module-57-58.html",
+      "width": 390,
+      "page_errors": [],
+      "blocked_remote_requests": [],
+      "broken_images": 0
+    }
+  ],
+  "svg": [
+    {
+      "x": 0,
+      "y": 0,
+      "width": 792,
+      "height": 309.6000061035156,
+      "viewbox": [
+        0,
+        0,
+        792,
+        309.6000061035156
+      ],
+      "clipped": false,
+      "file": "mos-electrostatics.svg"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "width": 792,
+      "height": 302.3999938964844,
+      "viewbox": [
+        0,
+        0,
+        792,
+        302.3999938964844
+      ],
+      "clipped": false,
+      "file": "confinement-strain.svg"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "width": 720,
+      "height": 288,
+      "viewbox": [
+        0,
+        0,
+        720,
+        288
+      ],
+      "clipped": false,
+      "file": "thermoelectric-moments.svg"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "width": 720,
+      "height": 288,
+      "viewbox": [
+        0,
+        0,
+        720,
+        288
+      ],
+      "clipped": false,
+      "file": "dot-density.svg"
+    }
+  ],
+  "labs": [
+    {
+      "script": "mos_electrostatics_lab.py",
+      "exit_code": 0,
+      "output": "{\n  \"passed\": true,\n  \"parameters\": {\n    \"NA_m3\": 1e+23,\n    \"ni_m3\": 1e+16,\n    \"T_K\": 300.0,\n    \"oxide_nm\": 2\n  },\n  \"debye_length_nm\": 12.928828390447956,\n  \"bulk_p_m3\": 1.00000000000001e+23,\n  \"bulk_n_m3\": 999999999.9999901,\n  \"first_integral_charge_C_m2\": -0.0005863811921143257,\n  \"independent_BVP_charge_C_m2\": -0.000586381192115091,\n  \"relative_error\": 1.304956143144409e-12,\n  \"threshold_approx_V\": 0.9297025665480567,\n  \"phiB_V\": 0.4166850053263223,\n  \"capacitance_max_normalized_error\": 0.00024913794274403797,\n  \"laplace_strip_max_error\": 0.00023038365921679294\n}\n"
+    },
+    {
+      "script": "confinement_strain_lab.py",
+      "exit_code": 0,
+      "output": "{\n  \"passed\": true,\n  \"triangular\": {\n    \"field_V_m\": 10000000.0,\n    \"normal_mass_me\": 0.9,\n    \"airy_levels_eV\": [\n      0.03782317081411558,\n      0.06613007144715823,\n      0.08930516897277256\n    ],\n    \"grid_max_errors_eV\": [\n      4.082324899858103e-05,\n      1.0226470087734696e-05\n    ],\n    \"refinement_ratio\": 3.991919855859466\n  },\n  \"box_example\": {\n    \"thickness_nm\": 5,\n    \"heavy_ground_eV\": 0.01671245164910545,\n    \"light_ground_eV\": 0.0791642446536574\n  },\n  \"valley_repopulation\": [\n    {\n      \"upper_valley_shift_eV\": 0,\n      \"mu_eV\": -0.029543376958455183,\n      \"populations_m2\": [\n        7354142372354987.0,\n        1322928813822533.8,\n        1322928813822533.8\n      ],\n      \"normal_valley_fraction\": 0.7354142372354987,\n      \"equal_tau_conductivity_mass_me\": 0.21213984420507545\n    },\n    {\n      \"upper_valley_shift_eV\": 0.05,\n      \"mu_eV\": -0.022421430299638015,\n      \"populations_m2\": [\n        9493183821627414.0,\n        253408089186026.38,\n        253408089186026.38\n      ],\n      \"normal_valley_fraction\": 0.9493183821627414,\n      \"equal_tau_conductivity_mass_me\": 0.19387578686774487\n    }\n  ],\n  \"limits\": \"Strain represented only by a chosen valley-edge shift; masses and relaxation times held fixed. Not a microscopic strain or scattering calculation.\"\n}\n"
+    },
+    {
+      "script": "thermoelectric_lab.py",
+      "exit_code": 0,
+      "output": "{\n  \"passed\": true,\n  \"temperature_K\": 300.0,\n  \"moments_dimensionless\": [\n    0.21409742020226855,\n    0.46312374485828645,\n    1.368514256840488\n  ],\n  \"conductance_S\": 1.6588464508543393e-05,\n  \"seebeck_V_K\": -0.00018640540587953625,\n  \"peltier_V\": -0.05592162176386087,\n  \"open_circuit_heat_conductance_W_K\": 6.329728963217679e-11,\n  \"raw_heat_coefficient_W_K\": 2.362169797997706e-10,\n  \"finite_bias_checks\": [\n    {\n      \"relative_step\": 0.01,\n      \"max_relative_error\": 4.715106793673485e-06\n    },\n    {\n      \"relative_step\": 0.005,\n      \"max_relative_error\": 1.1787780772598566e-06\n    }\n  ],\n  \"variance_dimensionless\": 1.7128206630400138,\n  \"sharp_window\": {\n    \"width_kT\": 0.03,\n    \"conductance_S\": 2.440533656866446e-07,\n    \"power_factor_W_K2\": 7.248794100349483e-15\n  },\n  \"conventions\": \"Physical charge current left to right Ic=-q JN; deltaT=TL-TR; deltaV=VL-VR=-(muL-muR)/q; S=-deltaV/deltaT at Ic=0; heat positive left to right.\",\n  \"limits\": \"Elastic single orbital transmission, linear response, no phonon heat. Fixed-height narrowing has vanishing conductance and power.\"\n}\n"
+    },
+    {
+      "script": "dot_dft_lab.py",
+      "exit_code": 0,
+      "output": "{\n  \"passed\": true,\n  \"dot_samples\": 31,\n  \"dimer_samples\": 41,\n  \"max_ode_error\": 2.1602469812975755e-10,\n  \"max_density_error\": 1.8252066524837574e-13\n}\n"
+    }
+  ],
+  "passed": true,
+  "scoped_recheck": "qa-thermal-bulk-addendum.json (source bulk-density extension added after combined audit; updated page rechecked at both widths)",
+  "raw_control_character_scan": {
+    "passed": true,
+    "files": 38,
+    "unexpected_controls": [],
+    "specific_equation": "delta U_ES=q^2 delta N/C_ES repaired before the combined browser audit; no orphan carriage return remains"
+  },
+  "markdown_math_parity": "markdown-math-parity-50-60.json",
+  "source_map": "source-map-checks-50-60.json",
+  "visual_review": {
+    "reviewer": "Authoring subagent; bounded screenshot self-review",
+    "figure_crops": [
+      "qa-screenshots/module-50-53-figure-0.png",
+      "qa-screenshots/module-54-56-figure-0.png",
+      "qa-screenshots/module-57-58-figure-0.png",
+      "qa-screenshots/module-58-60-figure-0.png"
+    ],
+    "mobile_top_crops": [
+      "qa-screenshots/module-50-53-390-top.png",
+      "qa-screenshots/module-54-56-390-top.png",
+      "qa-screenshots/module-57-58-390-top.png",
+      "qa-screenshots/module-58-60-390-top.png"
+    ],
+    "findings": "All four figures show visible axes, units and legends. MOS surface potential bends toward inversion while quasistatic gate capacitance returns toward oxide value. Airy levels/turning points and normal-valley repopulation match computed values. Bounded narrow filters lose conductance/power factor. Dot current vanishes at zero bias; exact dimer densities overlap as intended. Four mobile page tops wrap and math renders without clipping.",
+    "limits": "Not every paragraph, expanded solution or mobile enlarged figure was screenshot-reviewed. DOM audits cover all rendered math; SVG bounds checks cover all four new figures. No full audiovisual or independent expert review."
+  }
+}

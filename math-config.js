@@ -1,0 +1,2 @@
+window.MathJax={tex:{inlineMath:[['$','$']],displayMath:[['$$','$$']],processEscapes:true},svg:{fontCache:'local'},options:{skipHtmlTags:['script','noscript','style','textarea','pre','code']}};
+function copyCode(button){const value=button.parentElement.querySelector('code').textContent;navigator.clipboard.writeText(value).then(()=>{button.textContent='Copied';setTimeout(()=>button.textContent='Copy',1500)})}

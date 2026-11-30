@@ -1,0 +1,207 @@
+{
+  "scope": "Authored modules covering L41\u201349; caption self-review only",
+  "static": [
+    {
+      "file": "module-41-43.html",
+      "check": "checktex.py",
+      "exit_code": 0,
+      "output": "[checktex] chapters\\module-41-43.html: 76 math segment(s), 0 issue(s)\n"
+    },
+    {
+      "file": "module-41-43.html",
+      "check": "checklt.py",
+      "exit_code": 0,
+      "output": "[checklt] chapters\\module-41-43.html: 0 math segment(s) with raw < or >\n"
+    },
+    {
+      "file": "module-41-43.html",
+      "check": "check_links.py",
+      "exit_code": 0,
+      "output": "[check_links] chapters\\module-41-43.html: 0 internal link(s), 0 broken; 0 unlinked section ref(s)\n"
+    },
+    {
+      "file": "module-41-43.html",
+      "check": "check_svg.py",
+      "exit_code": 0,
+      "output": "[check_svg] chapters\\module-41-43.html: 0 hard issue(s), 0 advisory\n"
+    },
+    {
+      "file": "module-41-43.html",
+      "check": "check_prose.py",
+      "exit_code": 0,
+      "output": "[check_prose] chapters\\module-41-43.html: 0 advisory prose flag(s)\n  (advisory \u2014 verify each; then read every paragraph aloud, generator-script prose included)\n"
+    },
+    {
+      "file": "module-41-43.html",
+      "check": "check_proofs.py",
+      "exit_code": 0,
+      "output": "[check_proofs] chapters\\module-41-43.html: 0 asserted proposition(s) (no adjacent .proof)\n  every proposition/theorem/lemma is proved. (Still eyeball boxed .keyresult siblings \u2014 an unproved sibling law is a judgement call this can't see.)\n"
+    },
+    {
+      "file": "module-41-43.html",
+      "check": "check_code.py",
+      "exit_code": 0,
+      "output": "[check_code] chapters\\module-41-43.html: 0 Python code block(s) checked (pycodestyle); 0 issue(s).\n"
+    },
+    {
+      "file": "module-44-49.html",
+      "check": "checktex.py",
+      "exit_code": 0,
+      "output": "[checktex] chapters\\module-44-49.html: 108 math segment(s), 0 issue(s)\n"
+    },
+    {
+      "file": "module-44-49.html",
+      "check": "checklt.py",
+      "exit_code": 0,
+      "output": "[checklt] chapters\\module-44-49.html: 0 math segment(s) with raw < or >\n"
+    },
+    {
+      "file": "module-44-49.html",
+      "check": "check_links.py",
+      "exit_code": 0,
+      "output": "[check_links] chapters\\module-44-49.html: 0 internal link(s), 0 broken; 0 unlinked section ref(s)\n"
+    },
+    {
+      "file": "module-44-49.html",
+      "check": "check_svg.py",
+      "exit_code": 0,
+      "output": "[check_svg] chapters\\module-44-49.html: 0 hard issue(s), 0 advisory\n"
+    },
+    {
+      "file": "module-44-49.html",
+      "check": "check_prose.py",
+      "exit_code": 0,
+      "output": "[check_prose] chapters\\module-44-49.html: 0 advisory prose flag(s)\n  (advisory \u2014 verify each; then read every paragraph aloud, generator-script prose included)\n"
+    },
+    {
+      "file": "module-44-49.html",
+      "check": "check_proofs.py",
+      "exit_code": 0,
+      "output": "[check_proofs] chapters\\module-44-49.html: 0 asserted proposition(s) (no adjacent .proof)\n  every proposition/theorem/lemma is proved. (Still eyeball boxed .keyresult siblings \u2014 an unproved sibling law is a judgement call this can't see.)\n"
+    },
+    {
+      "file": "module-44-49.html",
+      "check": "check_code.py",
+      "exit_code": 0,
+      "output": "[check_code] chapters\\module-44-49.html: 0 Python code block(s) checked (pycodestyle); 0 issue(s).\n"
+    }
+  ],
+  "local_links": [],
+  "browser": [
+    {
+      "rendered": 76,
+      "mathErrors": 0,
+      "unhiddenInlineScrollers": 0,
+      "wideInline": 3,
+      "wideDisplay": 0,
+      "blockedOverflow": 0,
+      "pageOverflow": false,
+      "file": "module-41-43.html",
+      "width": 1440,
+      "page_errors": [],
+      "blocked_remote_requests": [],
+      "broken_images": 0
+    },
+    {
+      "rendered": 76,
+      "mathErrors": 0,
+      "unhiddenInlineScrollers": 0,
+      "wideInline": 3,
+      "wideDisplay": 0,
+      "blockedOverflow": 0,
+      "pageOverflow": false,
+      "file": "module-41-43.html",
+      "width": 390,
+      "page_errors": [],
+      "blocked_remote_requests": [],
+      "broken_images": 0
+    },
+    {
+      "rendered": 108,
+      "mathErrors": 0,
+      "unhiddenInlineScrollers": 0,
+      "wideInline": 15,
+      "wideDisplay": 0,
+      "blockedOverflow": 0,
+      "pageOverflow": false,
+      "file": "module-44-49.html",
+      "width": 1440,
+      "page_errors": [],
+      "blocked_remote_requests": [],
+      "broken_images": 0
+    },
+    {
+      "rendered": 108,
+      "mathErrors": 0,
+      "unhiddenInlineScrollers": 0,
+      "wideInline": 10,
+      "wideDisplay": 0,
+      "blockedOverflow": 0,
+      "pageOverflow": false,
+      "file": "module-44-49.html",
+      "width": 390,
+      "page_errors": [],
+      "blocked_remote_requests": [],
+      "broken_images": 0
+    }
+  ],
+  "svg": [
+    {
+      "x": 0,
+      "y": 0,
+      "width": 792,
+      "height": 302.3999938964844,
+      "viewbox": [
+        0,
+        0,
+        792,
+        302.3999938964844
+      ],
+      "clipped": false,
+      "file": "gradual-channel.svg"
+    },
+    {
+      "x": 0,
+      "y": -0.4699237048625946,
+      "width": 792,
+      "height": 310.0699157714844,
+      "viewbox": [
+        0,
+        0,
+        792,
+        309.6000061035156
+      ],
+      "clipped": false,
+      "file": "ballistic-injection.svg"
+    }
+  ],
+  "labs": [
+    {
+      "script": "gradual_channel_lab.py",
+      "exit_code": 0,
+      "output": "{\n  \"passed\": true,\n  \"parameters\": {\n    \"width_m\": 1e-06,\n    \"length_m\": 1e-06,\n    \"mobility_m2_Vs\": 0.03,\n    \"oxide_thickness_nm\": 2,\n    \"oxide_relative_permittivity\": 3.9,\n    \"Cox_F_m2\": 0.017265666246659997,\n    \"overdrive_V\": 0.5\n  },\n  \"profiles\": [\n    {\n      \"drain_V\": 0.1,\n      \"current_A\": 2.3308649432990994e-05,\n      \"max_ODE_potential_error_V\": 6.938893903907228e-17,\n      \"source_field_magnitude_V_m\": 90000.0\n    },\n    {\n      \"drain_V\": 0.3,\n      \"current_A\": 5.438684867697899e-05,\n      \"max_ODE_potential_error_V\": 3.892441924335799e-13,\n      \"source_field_magnitude_V_m\": 210000.0\n    },\n    {\n      \"drain_V\": 0.49,\n      \"current_A\": 6.4720349925605e-05,\n      \"max_ODE_potential_error_V\": 1.5849210832641347e-11,\n      \"source_field_magnitude_V_m\": 249900.00000000003\n    },\n    {\n      \"drain_V\": 0.5,\n      \"current_A\": 6.474624842497499e-05,\n      \"max_ODE_potential_error_V\": 1.613226219276953e-11,\n      \"source_field_magnitude_V_m\": 250000.0\n    }\n  ],\n  \"pinch_off_normalized_charge_inventory\": 0.6666666666666669,\n  \"thermal_limit_300K_mV_decade\": 59.52642933233172\n}\n"
+    },
+    {
+      "script": "injection_lab.py",
+      "exit_code": 0,
+      "output": "{\n  \"passed\": true,\n  \"cartesian_moment_checks\": [\n    {\n      \"eta_source\": -4.0,\n      \"qV_over_kT\": 0.0,\n      \"cartesian_velocity_m_s\": 0.0,\n      \"fermi_integral_velocity_m_s\": 0.0\n    },\n    {\n      \"eta_source\": -4.0,\n      \"qV_over_kT\": 0.5,\n      \"cartesian_velocity_m_s\": 29388.74661425099,\n      \"fermi_integral_velocity_m_s\": 29388.74661425131\n    },\n    {\n      \"eta_source\": -4.0,\n      \"qV_over_kT\": 5.0,\n      \"cartesian_velocity_m_s\": 118997.71249736755,\n      \"fermi_integral_velocity_m_s\": 118997.71249736879\n    },\n    {\n      \"eta_source\": 0.0,\n      \"qV_over_kT\": 0.0,\n      \"cartesian_velocity_m_s\": 0.0,\n      \"fermi_integral_velocity_m_s\": 0.0\n    },\n    {\n      \"eta_source\": 0.0,\n      \"qV_over_kT\": 0.5,\n      \"cartesian_velocity_m_s\": 26551.62763000001,\n      \"fermi_integral_velocity_m_s\": 26551.627630000254\n    },\n    {\n      \"eta_source\": 0.0,\n      \"qV_over_kT\": 5.0,\n      \"cartesian_velocity_m_s\": 130371.53318925232,\n      \"fermi_integral_velocity_m_s\": 130371.53318925353\n    },\n    {\n      \"eta_source\": 4.0,\n      \"qV_over_kT\": 0.0,\n      \"cartesian_velocity_m_s\": 0.0,\n      \"fermi_integral_velocity_m_s\": 0.0\n    },\n    {\n      \"eta_source\": 4.0,\n      \"qV_over_kT\": 0.5,\n      \"cartesian_velocity_m_s\": 16791.936454823863,\n      \"fermi_integral_velocity_m_s\": 16791.93645482343\n    },\n    {\n      \"eta_source\": 4.0,\n      \"qV_over_kT\": 5.0,\n      \"cartesian_velocity_m_s\": 171754.0063796465,\n      \"fermi_integral_velocity_m_s\": 171754.0063796467\n    }\n  ],\n  \"fixed_charge_compensation\": [\n    {\n      \"equilibrium_eta\": -5.0,\n      \"high_bias_eta\": -4.303489508218016,\n      \"barrier_shift_meV\": -18.00618908479796\n    },\n    {\n      \"equilibrium_eta\": 0.0,\n      \"high_bias_eta\": 1.098612288667735,\n      \"barrier_shift_meV\": -28.401324652013738\n    },\n    {\n      \"equilibrium_eta\": 4.0,\n      \"high_bias_eta\": 8.035976299458936,\n      \"barrier_shift_meV\": -104.33805843167129\n    }\n  ],\n  \"nanowire_checks\": [\n    {\n      \"eta_source\": -3.0,\n      \"qV_over_kT\": 2.0,\n      \"current_A\": 8.387115709966196e-08,\n      \"linear_density_m_inverse\": 5695669.969902683,\n      \"velocity_m_s\": 91908.86952531918\n    },\n    {\n      \"eta_source\": 0.0,\n      \"qV_over_kT\": 2.0,\n      \"current_A\": 1.1341577526974577e-06,\n      \"linear_density_m_inverse\": 75711793.73467046,\n      \"velocity_m_s\": 93497.40055213631\n    },\n    {\n      \"eta_source\": 4.0,\n      \"qV_over_kT\": 2.0,\n      \"current_A\": 3.788186826886734e-06,\n      \"linear_density_m_inverse\": 379322042.3165365,\n      \"velocity_m_s\": 62332.26603803803\n    }\n  ],\n  \"thermal_speed_m_s\": 120304.7664239684\n}\n"
+    }
+  ],
+  "passed": true,
+  "markdown_math_parity": "markdown-math-parity-41-49.json",
+  "source_map": "source-map-checks-41-49.json",
+  "visual_review": {
+    "reviewer": "Authoring subagent; bounded screenshot self-review",
+    "figure_crops": [
+      "qa-screenshots/module-41-43-figure-0.png",
+      "qa-screenshots/module-44-49-figure-0.png"
+    ],
+    "mobile_top_crops": [
+      "qa-screenshots/module-41-43-390-top.png",
+      "qa-screenshots/module-44-49-390-top.png"
+    ],
+    "findings": "All axes/labels/legends visible in desktop figure crops; classical potential approaches correct drain limits and field concentrates near pinch-off; injection distribution loses backward population and degenerate velocity exceeds thermal limit as derived. Mobile page tops wrap without clipping and inline math renders.",
+    "limits": "Not every page paragraph, open exercise, or enlarged mobile figure was screenshot-reviewed; DOM audit covers all rendered formulas and SVG extent checks cover figure bounds."
+  },
+  "source_link_correction": "Post-render href-only fix binds the L48 19:55 link to actual L48 ID A91244GAkLg; no prose/formulas/layout changed. Rebuilt MD and reran complete source-ID/label/range and formula parity checks."
+}

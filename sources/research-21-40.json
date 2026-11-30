@@ -1,0 +1,50 @@
+{
+  "verification": "Primary paper publisher/author repository or official course search result inspected in production turn; no complete independent AV audit",
+  "sources": [
+    {
+      "url": "https://pure.rug.nl/ws/files/14504498/1988PhysRevLettvWees.pdf",
+      "title": "van Wees et al., 1988, quantized conductance of point contacts",
+      "use": "L21–23: historical experimental test of mode quantization"
+    },
+    {
+      "url": "https://doi.org/10.1088/0022-3719/21/8/002",
+      "title": "Wharam et al., 1988, one-dimensional ballistic constriction",
+      "use": "L21–23: independent conductance-quantization experiment"
+    },
+    {
+      "url": "https://courses.edx.org/asset-v1%3APurdueX%2Bnano530x%2BT12016%2Btype%40asset%2Bblock/LNS_Notes_Combined.pdf",
+      "title": "Lundstrom, Purdue nanoscale transistor notes",
+      "use": "L24–32: backscattering vs collision free path and bottom-up transport conventions"
+    },
+    {
+      "url": "https://courses.cit.cornell.edu/ece5390/5_fgr_bte_transport.pdf",
+      "title": "Cornell transport course chapter",
+      "use": "L24–27: concentration-gradient current and generalized Einstein relation"
+    },
+    {
+      "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.57.1761",
+      "title": "Büttiker, 1986, Four-Terminal Phase-Coherent Conductance",
+      "use": "L33–34: operational voltage terminals; our simplified weak-probe derivation is an extension"
+    },
+    {
+      "url": "https://www.nature.com/articles/nature12183",
+      "title": "Lee et al., 2013, Heat dissipation in atomic-scale junctions",
+      "use": "L33–34: energy-dependent transmission and asymmetric electrode heating"
+    },
+    {
+      "url": "https://tsukuba.repo.nii.ac.jp/record/7629/files/JAP_76-8.pdf",
+      "title": "Natori, 1994, Ballistic metal-oxide-semiconductor field effect transistor",
+      "use": "L35–40: injection-based current independent of a mobility parameter"
+    },
+    {
+      "url": "https://ocw.mit.edu/courses/6-012-microelectronic-devices-and-circuits-fall-2009/resources/mit6_012f09_lec11_gradual/",
+      "title": "MIT 6.012 gradual-channel lecture",
+      "use": "L38–40: explicitly labeled conventional long-channel comparison"
+    }
+  ],
+  "access_limits": [
+    "Cornell full PDF open hit browser-tool size limit; source-search extract included the supported gradient/Einstein equations.",
+    "Natori author-repository full open returned429 after source-search abstract verification; primary metadata/abstract support the mobility-free current claim.",
+    "Purdue original course PDF and MIT full gradual-channel PDF opened successfully; no copies of third-party PDFs redistributed in this folder."
+  ]
+}
